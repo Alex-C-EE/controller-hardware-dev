@@ -217,7 +217,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 0 -25.4 0)
 				(length 5.08)
 				(name "SEH"
@@ -235,7 +235,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 0 -27.94 0)
 				(length 5.08)
 				(name "SEL"
@@ -271,7 +271,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 0 -33.02 0)
 				(length 5.08)
 				(name "CS"
@@ -289,7 +289,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 0 -38.1 0)
 				(length 5.08)
 				(name "CL"
@@ -325,7 +325,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 0 -48.26 0)
 				(length 5.08)
 				(name "THER"
@@ -343,7 +343,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 0 180)
 				(length 5.08)
 				(name "OUT1"
@@ -361,7 +361,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -2.54 180)
 				(length 5.08)
 				(name "OUT1"
@@ -379,7 +379,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -7.62 180)
 				(length 5.08)
 				(name "OUT2"
@@ -397,7 +397,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -10.16 180)
 				(length 5.08)
 				(name "OUT2"
@@ -415,7 +415,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -15.24 180)
 				(length 5.08)
 				(name "OUT3"
@@ -433,7 +433,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -17.78 180)
 				(length 5.08)
 				(name "OUT3"
@@ -451,7 +451,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -22.86 180)
 				(length 5.08)
 				(name "OUT4"
@@ -469,7 +469,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 40.64 -25.4 180)
 				(length 5.08)
 				(name "OUT4"

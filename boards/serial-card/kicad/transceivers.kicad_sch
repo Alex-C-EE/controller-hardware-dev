@@ -3225,7 +3225,7 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "HC-RJ45-059D-2x4-2-04"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12571,7 +12571,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -13338,7 +13338,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -15829,7 +15829,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16696,7 +16696,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -17678,7 +17678,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19906,7 +19906,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 127 0)
 			(hide yes)
 			(show_name no)
@@ -21091,7 +21091,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -22538,7 +22538,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-RJ45-059D-2x4-2-04"
 			(at 541.02 68.58 0)
 			(hide yes)
 			(show_name no)

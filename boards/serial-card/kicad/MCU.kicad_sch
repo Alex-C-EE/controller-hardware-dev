@@ -3993,12 +3993,6 @@
 		(uuid "80fcc504-7088-4780-9f2c-6ca26f26ea3a")
 	)
 	(junction
-		(at 381 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "845faa2c-b334-46fa-89c5-1317258c3b04")
-	)
-	(junction
 		(at 27.94 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4077,12 +4071,6 @@
 		(uuid "ca488dca-9b4f-4139-8cf2-d3442e4c71b4")
 	)
 	(junction
-		(at 342.9 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d14a6abd-cb54-4bdf-a6a6-e21c3e7ae39b")
-	)
-	(junction
 		(at 35.56 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4131,16 +4119,6 @@
 			(type default)
 		)
 		(uuid "035813bb-1163-4c00-a264-0a0934b0379b")
-	)
-	(wire
-		(pts
-			(xy 383.54 105.41) (xy 381 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "059a9b18-d079-4243-9fdf-786cc8aec731")
 	)
 	(wire
 		(pts
@@ -4344,16 +4322,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 158.75) (xy 328.93 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a4f9b47-fffe-489c-a04e-d1d590f338fc")
-	)
-	(wire
-		(pts
 			(xy 314.96 148.59) (xy 328.93 148.59)
 		)
 		(stroke
@@ -4471,16 +4439,6 @@
 			(type default)
 		)
 		(uuid "41623e7f-20f0-477c-ad2d-b09e4ceb1746")
-	)
-	(wire
-		(pts
-			(xy 342.9 106.68) (xy 342.9 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44682c59-677d-4d9c-a80b-d078c0d26bdc")
 	)
 	(wire
 		(pts
@@ -4914,16 +4872,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 106.68) (xy 342.9 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a624ed6b-3854-4fdb-b6e5-19386a07a468")
-	)
-	(wire
-		(pts
 			(xy 146.05 107.95) (xy 153.67 107.95)
 		)
 		(stroke
@@ -5031,16 +4979,6 @@
 			(type default)
 		)
 		(uuid "b848fd2c-ac22-4b81-8004-2ffee103f13a")
-	)
-	(wire
-		(pts
-			(xy 332.74 158.75) (xy 328.93 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b93ab778-532b-4630-acaf-673278fd7bc9")
 	)
 	(wire
 		(pts
@@ -5492,16 +5430,6 @@
 		)
 		(uuid "007b8261-58ea-4605-a321-41dbaf6e898e")
 	)
-	(label "TX_LOOP"
-		(at 383.54 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "03b26dbb-61cb-4448-8771-1bb7ce851829")
-	)
 	(label "OSC"
 		(at 149.86 62.23 180)
 		(effects
@@ -5522,7 +5450,7 @@
 		)
 		(uuid "0846f6f1-a20a-4c0f-b536-c90bb7cd709b")
 	)
-	(label "RX"
+	(label "CONTROLLER_TX"
 		(at 196.85 113.03 0)
 		(effects
 			(font
@@ -5552,7 +5480,7 @@
 		)
 		(uuid "1446f226-af4f-4611-8900-471cfc8e0452")
 	)
-	(label "TX_LOOP"
+	(label "MODULE_TX"
 		(at 196.85 74.93 0)
 		(effects
 			(font
@@ -5842,16 +5770,6 @@
 		)
 		(uuid "8eacb39a-94b0-4dad-bddb-0ca465769967")
 	)
-	(label "RX"
-		(at 339.09 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9825cf47-2876-4d23-9205-af3018fb0b61")
-	)
 	(label "PROGRAMN"
 		(at 191.77 203.2 0)
 		(effects
@@ -5972,7 +5890,7 @@
 		)
 		(uuid "d75349a4-4c14-47ef-a6ca-2744abd063c3")
 	)
-	(label "RX"
+	(label "CONTROLLER_TX"
 		(at 196.85 59.69 0)
 		(effects
 			(font
@@ -5981,16 +5899,6 @@
 			(justify left bottom)
 		)
 		(uuid "d7b92c5f-fb99-42b0-836a-e5934e7d7cc7")
-	)
-	(label "TX"
-		(at 332.74 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd769c8a-37cb-4b30-bbce-8168046ee85b")
 	)
 	(label "HV_BANK_1_CURRENT_SENSE"
 		(at 191.77 167.64 0)
@@ -6012,7 +5920,7 @@
 		)
 		(uuid "e0a7664f-e54c-4a51-8bdc-d637eb6e4952")
 	)
-	(label "TX"
+	(label "CONTROLLER_RX"
 		(at 196.85 110.49 0)
 		(effects
 			(font
@@ -14263,5 +14171,16 @@
 			(justify left bottom)
 		)
 		(uuid "f727094b-2fa3-49e5-b4cb-55cf42733899")
+	)
+	(text "D1 Firmware Note: Drive LED_R/G/B (PC9/PC8/PA15, 5V-tolerant FT)\nas Open-Drain (OD); never Push-Pull HIGH against +5V."
+		(exclude_from_sim no)
+		(at 20.32 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d40580d3-8630-4234-aa3f-490fbbca60fa")
 	)
 )
