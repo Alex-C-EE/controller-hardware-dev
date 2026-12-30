@@ -6720,7 +6720,6 @@
 		)
 		(uuid "281fd235-864e-49aa-bb31-d2471810350f")
 	)
-
 	(wire
 		(pts
 			(xy 133.35 405.13) (xy 132.08 405.13)
@@ -7281,7 +7280,6 @@
 		)
 		(uuid "432c0fab-5983-47f2-8844-ffd3809d4a60")
 	)
-
 	(wire
 		(pts
 			(xy 228.6 448.31) (xy 238.76 448.31)
@@ -7292,7 +7290,6 @@
 		)
 		(uuid "445be878-5efe-47a7-ae52-0372d0d34ca7")
 	)
-
 	(wire
 		(pts
 			(xy 549.91 80.01) (xy 561.34 80.01)
@@ -7883,7 +7880,6 @@
 		)
 		(uuid "648498f0-a9c8-4a25-9691-5efa8919ab46")
 	)
-
 	(wire
 		(pts
 			(xy 175.26 129.54) (xy 199.39 129.54)
@@ -11802,7 +11798,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" ".1uf"
 			(at 242.57 445.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11813,7 +11809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 239.7252 448.31 0)
 			(hide yes)
 			(show_name no)
@@ -11846,7 +11842,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC1210KKX7R9BB106"
+		(property "Part number" "CC0402KRX7R9BB104"
 			(at 238.76 444.5 0)
 			(hide yes)
 			(show_name no)
@@ -11857,7 +11853,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C596319"
+		(property "LCSC#" "C131394"
 			(at 238.76 444.5 0)
 			(hide yes)
 			(show_name no)
@@ -13634,7 +13630,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uF"
 			(at 541.782 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13645,7 +13641,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 539.4452 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13700,7 +13696,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C784585"
+		(property "LCSC#" "C596319"
 			(at 538.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13722,7 +13718,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0805MKX5R8BB226"
+		(property "Part number" "CC1210KKX7R9BB106"
 			(at 538.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21487,7 +21483,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 87.63 144.2084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22215,7 +22211,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 82.55 268.6684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25777,7 +25773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uF"
 			(at 530.352 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25788,7 +25784,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 528.0152 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -25843,7 +25839,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C784585"
+		(property "LCSC#" "C596319"
 			(at 527.05 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -25865,7 +25861,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0805MKX5R8BB226"
+		(property "Part number" "CC1210KKX7R9BB106"
 			(at 527.05 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -26241,7 +26237,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 379.73 268.6684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27800,7 +27796,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 218.44 440.1184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28095,7 +28091,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uF"
 			(at 530.352 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28106,7 +28102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 528.0152 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -28161,7 +28157,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C784585"
+		(property "LCSC#" "C596319"
 			(at 527.05 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -28183,7 +28179,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0805MKX5R8BB226"
+		(property "Part number" "CC1210KKX7R9BB106"
 			(at 527.05 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -29478,7 +29474,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uF"
 			(at 541.782 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29489,7 +29485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 539.4452 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -29544,7 +29540,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C784585"
+		(property "LCSC#" "C596319"
 			(at 538.48 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -29566,7 +29562,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0805MKX5R8BB226"
+		(property "Part number" "CC1210KKX7R9BB106"
 			(at 538.48 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -30993,7 +30989,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 388.62 144.2084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32724,7 +32720,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 218.44 402.0184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35534,7 +35530,6 @@
 		)
 		(uuid "b2ea0245-94b8-41fc-8e5f-ec8c670d0969")
 	)
-
 	(wire
 		(pts
 			(xy 97.79 144.78) (xy 97.79 148.59)
@@ -36071,7 +36066,6 @@
 			)
 		)
 	)
-
 	(text "RJ45 Port Power TVS Protection (26V Unidirectional, place near J3 RJ45 power pins)"
 		(exclude_from_sim no)
 		(at 368.30 330.20 0)
@@ -37851,7 +37845,6 @@
 			)
 		)
 	)
-
 	(text "POWER BUDGET NOTE (Deferred P1-4):\n- U65 (LMR51420) is rated 2 A total across all 8 +5V_PORT channels (VL_BANK_1 + VL_BANK_2).\n- L5 (FXL0650-6R8-M) is already rated 4 A Irms / 5.8 A Isat; drop-in 3 A upgrade: LMR51430YDDCR (SOT-23-6).\n- JP1-JP4 shunts (TSW-101) are rated 3 A/bank; firmware must cap aggregate bank current <= 3 A (<= 2 A total on +5V_PORT)."
 		(exclude_from_sim no)
 		(at 64.77 383.54 0)
@@ -37863,7 +37856,6 @@
 		)
 		(uuid "15a9a7a8-0347-4792-af02-e79873500780")
 	)
-
 	(text "C114/C135 (C_FF): DNP by default; populate 22-47pF if phase-margin tuning needed per LMR51420 DS."
 		(exclude_from_sim no)
 		(at 64.77 490.22 0)

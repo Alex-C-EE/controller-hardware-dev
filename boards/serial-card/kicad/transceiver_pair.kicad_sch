@@ -3587,6 +3587,547 @@
 				)
 				(embedded_fonts no)
 			)
+		(symbol "Device:R_Pack04_Split"
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "RN"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R_Pack04_Split"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "4 resistor network, parallel topology, split"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R network parallel topology isolated"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_0_1"
+					(rectangle
+						(start 1.016 2.54)
+						(end -1.016 -2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_1_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R1.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R1.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_2_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R2.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R2.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_3_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R3.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R3.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_4_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R4.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R4.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Diode:BAT54SDW"
+				(pin_names
+					(offset 1.016)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "D"
+					(at 0 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "BAT54SDW"
+					(at 0 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+					(at 0 -4.445 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+					(at 0 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Schottky diode array 2 pair Com A, SOT-363"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "diode"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SOT?363*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "BAT54SDW_0_1"
+					(polyline
+						(pts
+							(xy -0.635 0.635) (xy -0.635 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.905 -1.27) (xy -1.905 -0.635)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 0) (xy -1.27 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 -1.27) (xy 1.27 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "BAT54SDW_1_1"
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "K"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "BAT54SDW_2_1"
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "K"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "BAT54SDW_3_1"
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "K"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "BAT54SDW_4_1"
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "K"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
 	)
 	(text "12 Mbps: THVD1420D\n50 Mbps: THVD1450D"
 		(exclude_from_sim no)
@@ -4140,7 +4681,6 @@
 		)
 		(uuid "6da3e25a-3266-4538-a357-7d052596ea07")
 	)
-
 	(wire
 		(pts
 			(xy 208.28 135.89) (xy 213.36 135.89)
@@ -4561,7 +5101,6 @@
 		)
 		(uuid "ce2b112a-3e16-449b-9728-86e1c23675f4")
 	)
-
 	(wire
 		(pts
 			(xy 285.75 109.22) (xy 285.75 111.76)
@@ -10464,7 +11003,7 @@
 			)
 		)
 	)
-(symbol
+	(symbol
 		(lib_id "Device:C")
 		(at 36.83 259.08 180)
 		(unit 1)
@@ -10628,7 +11167,7 @@
 			)
 		)
 	)
-(symbol
+	(symbol
 		(lib_id "power:+5V")
 		(at 36.83 255.27 0)
 		(unit 1)
@@ -10734,7 +11273,7 @@
 			)
 		)
 	)
-(symbol
+	(symbol
 		(lib_id "power:GND")
 		(at 36.83 262.89 0)
 		(unit 1)
@@ -10900,7 +11439,7 @@
 		(uuid "f153962c-3ec4-4259-8568-ff937c7be601")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 40.64 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -10910,7 +11449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71eb2424-edcf-4f87-ba4c-adacc23bc10a")
-		(property "Reference" "R424"
+		(property "Reference" "RN5"
 			(at 43.18 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10932,7 +11471,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10965,7 +11504,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07100KL"
+		(property "Part number" "4D02WGJ0104TCE"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10976,7 +11515,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C25724"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10987,7 +11526,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11001,41 +11540,41 @@
 		(pin "1"
 			(uuid "3025d12c-c867-47db-90e3-68254ad1db94")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "d054a466-3808-4666-8a26-1eae46a2e9f0")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R424")
+					(reference "RN5")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R432")
+					(reference "RN6")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R440")
+					(reference "RN7")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R448")
+					(reference "RN8")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R456")
+					(reference "RN9")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R464")
+					(reference "RN10")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R472")
+					(reference "RN11")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R480")
+					(reference "RN12")
 					(unit 1)
 				)
 			)
@@ -11433,7 +11972,7 @@
 		(uuid "6285d9c7-8d38-4d36-99c3-cb6c9e38ae2e")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 71.12 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -11443,7 +11982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04750530-b296-43f3-9420-7acb49ec79f1")
-		(property "Reference" "R425"
+		(property "Reference" "RN13"
 			(at 73.66 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11465,7 +12004,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11498,7 +12037,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-0710KL"
+		(property "Part number" "4D02WGJ0103TCE"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11509,7 +12048,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60490"
+		(property "LCSC#" "C25725"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11520,7 +12059,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11534,41 +12073,41 @@
 		(pin "1"
 			(uuid "0bbe6673-266f-4c56-84f0-2b79eb707c1f")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "80041fcf-d6d1-45eb-95af-dcdb0da77520")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R425")
+					(reference "RN13")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R433")
+					(reference "RN14")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R441")
+					(reference "RN15")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R449")
+					(reference "RN16")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R457")
+					(reference "RN17")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R465")
+					(reference "RN18")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R473")
+					(reference "RN19")
 					(unit 1)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R481")
+					(reference "RN20")
 					(unit 1)
 				)
 			)
@@ -11737,9 +12276,9 @@
 		(uuid "068a2adc-a32e-4f56-8d42-369e15d3b910")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 40.64 109.22 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11747,7 +12286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d83c9be-e3df-454a-8431-8c5b250463fe")
-		(property "Reference" "R426"
+		(property "Reference" "RN5"
 			(at 43.18 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11769,7 +12308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11802,7 +12341,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07100KL"
+		(property "Part number" "4D02WGJ0104TCE"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11813,7 +12352,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C25724"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11824,7 +12363,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11835,7 +12374,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "79f6a24d-522b-4c33-bd1b-91c1aaf72902")
 		)
 		(pin "2"
@@ -11844,36 +12383,36 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R426")
-					(unit 1)
+					(reference "RN5")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R434")
-					(unit 1)
+					(reference "RN6")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R442")
-					(unit 1)
+					(reference "RN7")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R450")
-					(unit 1)
+					(reference "RN8")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R458")
-					(unit 1)
+					(reference "RN9")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R466")
-					(unit 1)
+					(reference "RN10")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R474")
-					(unit 1)
+					(reference "RN11")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R482")
-					(unit 1)
+					(reference "RN12")
+					(unit 2)
 				)
 			)
 		)
@@ -12270,9 +12809,9 @@
 		(uuid "9de3274a-f66c-49c8-8890-2d2fb2bff731")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 71.12 87.63 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12280,7 +12819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12670c36-51f5-49af-bf20-0481e48b7c81")
-		(property "Reference" "R427"
+		(property "Reference" "RN13"
 			(at 73.66 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12302,7 +12841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 71.12 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12335,7 +12874,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-0710KL"
+		(property "Part number" "4D02WGJ0103TCE"
 			(at 71.12 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12346,7 +12885,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60490"
+		(property "LCSC#" "C25725"
 			(at 71.12 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12357,7 +12896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 71.12 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12368,7 +12907,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "906ba8a4-9bbc-461d-b684-9492273a1d32")
 		)
 		(pin "2"
@@ -12377,36 +12916,36 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R427")
-					(unit 1)
+					(reference "RN13")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R435")
-					(unit 1)
+					(reference "RN14")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R443")
-					(unit 1)
+					(reference "RN15")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R451")
-					(unit 1)
+					(reference "RN16")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R459")
-					(unit 1)
+					(reference "RN17")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R467")
-					(unit 1)
+					(reference "RN18")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R475")
-					(unit 1)
+					(reference "RN19")
+					(unit 2)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R483")
-					(unit 1)
+					(reference "RN20")
+					(unit 2)
 				)
 			)
 		)
@@ -12816,152 +13355,6 @@
 			(type default)
 		)
 		(uuid "cff11b51-de18-44c7-96f1-69e29ee1047f")
-	)
-	(symbol
-		(lib_id "Diode:BAT54S")
-		(at 127.00 80.01 270)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00d8ff96-0dd7-48ac-a1cc-daf536c7f15b")
-		(property "Reference" "D61"
-			(at 116.84 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LBAT54SLT1G"
-			(at 113.03 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Series Schottky Diode 30V 200mA SOT-23"
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "LBAT54SLT1G"
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C12765"
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "LRC"
-			(at 127.00 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d5fc4cb-11c1-47cd-9f8d-ec194bfcf5d5")
-		)
-		(pin "2"
-			(uuid "ba21cfd9-2dba-4a34-94f1-62f44bece04d")
-		)
-		(pin "3"
-			(uuid "926e2957-0027-41ec-9a5e-2b380f937e32")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "D61")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "D65")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "D69")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "D73")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "D77")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "D81")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "D85")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "D89")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(wire
 		(pts
@@ -13544,152 +13937,6 @@
 		)
 		(uuid "0c02e8d6-e0b9-44b8-809c-90993b0829f8")
 	)
-	(symbol
-		(lib_id "Diode:BAT54S")
-		(at 175.26 80.01 270)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a9ee9c6d-1c07-459a-a680-10b35b8c7586")
-		(property "Reference" "D62"
-			(at 165.10 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LBAT54SLT1G"
-			(at 161.29 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Series Schottky Diode 30V 200mA SOT-23"
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "LBAT54SLT1G"
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C12765"
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "LRC"
-			(at 175.26 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ddd88c7-b232-4127-a2b4-d8c4174002e4")
-		)
-		(pin "2"
-			(uuid "a9b0d0b3-7708-41f0-9903-a6853c2cdfde")
-		)
-		(pin "3"
-			(uuid "d3ea29ba-3dde-4d84-ac43-4c85e54b0465")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "D62")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "D66")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "D70")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "D74")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "D78")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "D82")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "D86")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "D90")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 180.34 80.01) (xy 190.50 80.01)
@@ -14039,9 +14286,9 @@
 		(uuid "490ec24d-2f11-4b1f-bc8b-1b6453782673")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 40.64 172.72 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14049,7 +14296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc9a073f-6aca-4ea5-96f5-cdee6f21ee53")
-		(property "Reference" "R428"
+		(property "Reference" "RN5"
 			(at 43.18 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14071,7 +14318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -14104,7 +14351,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07100KL"
+		(property "Part number" "4D02WGJ0104TCE"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -14115,7 +14362,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C25724"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -14126,7 +14373,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -14137,45 +14384,45 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "1611c194-3146-47b5-af26-7a134a201dfc")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "32d72cc2-2a09-4838-b765-cc8914bb65ec")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R428")
-					(unit 1)
+					(reference "RN5")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R436")
-					(unit 1)
+					(reference "RN6")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R444")
-					(unit 1)
+					(reference "RN7")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R452")
-					(unit 1)
+					(reference "RN8")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R460")
-					(unit 1)
+					(reference "RN9")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R468")
-					(unit 1)
+					(reference "RN10")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R476")
-					(unit 1)
+					(reference "RN11")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R484")
-					(unit 1)
+					(reference "RN12")
+					(unit 3)
 				)
 			)
 		)
@@ -14572,9 +14819,9 @@
 		(uuid "dec321db-c5f1-46ab-b393-201115cbbb30")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 71.12 151.13 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14582,7 +14829,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22b41833-1c56-4cd9-9dec-d1b034281a09")
-		(property "Reference" "R429"
+		(property "Reference" "RN13"
 			(at 73.66 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14604,7 +14851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 71.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14637,7 +14884,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-0710KL"
+		(property "Part number" "4D02WGJ0103TCE"
 			(at 71.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14648,7 +14895,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60490"
+		(property "LCSC#" "C25725"
 			(at 71.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14659,7 +14906,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 71.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14670,45 +14917,45 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "d0a8bcef-265a-4547-be44-da3445e9ca58")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "14f530c9-fc14-46c8-b4ab-e707a1d5bbe2")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R429")
-					(unit 1)
+					(reference "RN13")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R437")
-					(unit 1)
+					(reference "RN14")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R445")
-					(unit 1)
+					(reference "RN15")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R453")
-					(unit 1)
+					(reference "RN16")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R461")
-					(unit 1)
+					(reference "RN17")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R469")
-					(unit 1)
+					(reference "RN18")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R477")
-					(unit 1)
+					(reference "RN19")
+					(unit 3)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R485")
-					(unit 1)
+					(reference "RN20")
+					(unit 3)
 				)
 			)
 		)
@@ -14876,9 +15123,9 @@
 		(uuid "97ee339f-4cb8-47e9-a797-b421f0ca878b")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 40.64 215.90 0)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14886,7 +15133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53e90643-e223-4aca-9ecf-cee0fe8422bd")
-		(property "Reference" "R430"
+		(property "Reference" "RN5"
 			(at 43.18 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14908,7 +15155,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 40.64 215.90 0)
 			(hide yes)
 			(show_name no)
@@ -14941,7 +15188,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07100KL"
+		(property "Part number" "4D02WGJ0104TCE"
 			(at 40.64 215.90 0)
 			(hide yes)
 			(show_name no)
@@ -14952,7 +15199,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C25724"
 			(at 40.64 215.90 0)
 			(hide yes)
 			(show_name no)
@@ -14963,7 +15210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 40.64 215.90 0)
 			(hide yes)
 			(show_name no)
@@ -14974,45 +15221,45 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "383d661b-4b39-47ed-810e-6ff0971bfb77")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "21c1a8a5-3992-46f7-b1dd-2cd8d1edd58d")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R430")
-					(unit 1)
+					(reference "RN5")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R438")
-					(unit 1)
+					(reference "RN6")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R446")
-					(unit 1)
+					(reference "RN7")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R454")
-					(unit 1)
+					(reference "RN8")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R462")
-					(unit 1)
+					(reference "RN9")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R470")
-					(unit 1)
+					(reference "RN10")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R478")
-					(unit 1)
+					(reference "RN11")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R486")
-					(unit 1)
+					(reference "RN12")
+					(unit 4)
 				)
 			)
 		)
@@ -15409,9 +15656,9 @@
 		(uuid "e6bda8f9-cd10-4323-8cfe-437d2ec8d81c")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 71.12 194.31 0)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15419,7 +15666,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b156386b-8e7f-46c3-805a-3fab6060fc58")
-		(property "Reference" "R431"
+		(property "Reference" "RN13"
 			(at 73.66 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15441,7 +15688,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 71.12 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -15474,7 +15721,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-0710KL"
+		(property "Part number" "4D02WGJ0103TCE"
 			(at 71.12 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -15485,7 +15732,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60490"
+		(property "LCSC#" "C25725"
 			(at 71.12 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -15496,7 +15743,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 71.12 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -15507,45 +15754,45 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "fdc81877-00bb-4fe0-a96b-0c1e4535b4c5")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "21e311e7-bf75-41e8-a860-c01355da39a5")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "R431")
-					(unit 1)
+					(reference "RN13")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "R439")
-					(unit 1)
+					(reference "RN14")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "R447")
-					(unit 1)
+					(reference "RN15")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "R455")
-					(unit 1)
+					(reference "RN16")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "R463")
-					(unit 1)
+					(reference "RN17")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "R471")
-					(unit 1)
+					(reference "RN18")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "R479")
-					(unit 1)
+					(reference "RN19")
+					(unit 4)
 				)
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "R487")
-					(unit 1)
+					(reference "RN20")
+					(unit 4)
 				)
 			)
 		)
@@ -15955,152 +16202,6 @@
 			(type default)
 		)
 		(uuid "86bf0803-5040-4d40-9742-399c9280c866")
-	)
-	(symbol
-		(lib_id "Diode:BAT54S")
-		(at 127.00 186.69 270)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b86c8f4-ed33-4d1e-b590-c0cb1f083028")
-		(property "Reference" "D63"
-			(at 116.84 185.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LBAT54SLT1G"
-			(at 113.03 187.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Series Schottky Diode 30V 200mA SOT-23"
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "LBAT54SLT1G"
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C12765"
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "LRC"
-			(at 127.00 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd06f466-9c96-4cd1-8ca5-6a144a95e847")
-		)
-		(pin "2"
-			(uuid "2b758ed2-871a-4a1b-81a5-80216f02be0c")
-		)
-		(pin "3"
-			(uuid "593e1aa3-f46e-4d94-84d8-90010f4bf070")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "D63")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "D67")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "D71")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "D75")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "D79")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "D83")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "D87")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "D91")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(wire
 		(pts
@@ -16683,152 +16784,6 @@
 		)
 		(uuid "4e96c89a-99a4-4243-937e-45ba2c457ce7")
 	)
-	(symbol
-		(lib_id "Diode:BAT54S")
-		(at 175.26 186.69 270)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0a4110a0-f877-40a6-8285-a9bdf7419eef")
-		(property "Reference" "D64"
-			(at 165.10 185.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LBAT54SLT1G"
-			(at 161.29 187.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Series Schottky Diode 30V 200mA SOT-23"
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "LBAT54SLT1G"
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C12765"
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "LRC"
-			(at 175.26 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e4d94967-61a1-4890-9156-f8192795ae8f")
-		)
-		(pin "2"
-			(uuid "b5b984f0-064a-4c4c-8471-a0cab8fef7ee")
-		)
-		(pin "3"
-			(uuid "e24ed65f-a298-46b2-9dd3-5835365a6dff")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
-					(reference "D64")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
-					(reference "D68")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
-					(reference "D72")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
-					(reference "D76")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
-					(reference "D80")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
-					(reference "D84")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
-					(reference "D88")
-					(unit 1)
-				)
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
-					(reference "D92")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 180.34 186.69) (xy 190.50 186.69)
@@ -17129,7 +17084,6 @@
 		)
 		(uuid "4a1af0ab-571c-4f60-899c-78508386576a")
 	)
-
 	(wire
 		(pts
 			(xy 266.70 62.23) (xy 267.97 62.23)
@@ -17449,5 +17403,1209 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 127.00 76.20 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad1c544c-8077-4c40-b179-43becf9f025a")
+		(property "Reference" "D61"
+			(at 118.11 76.20 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 114.30 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 127.00 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02cfe3b5-00c0-40b3-97fd-8c11257d36f5")
+		)
+		(pin "6"
+			(uuid "c340a345-8d29-45b5-98bb-b8f124ec9129")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D61")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D63")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D65")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D67")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D69")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D71")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D73")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 127.00 83.82 90)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81982045-0e32-4f62-aa4d-03efca3fdcd1")
+		(property "Reference" "D61"
+			(at 118.11 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 114.30 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 127.00 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5be1ff7f-3226-4320-8c16-846d4e2d9258")
+		)
+		(pin "6"
+			(uuid "3c3e7fe1-7050-4794-8233-59dfe10bf266")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D61")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D63")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D65")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D67")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D69")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D71")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D73")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D75")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(junction
+		(at 127.00 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77e7acbe-f0e5-401d-bb76-df7579925689")
+	)
+	(wire
+		(pts
+			(xy 127.00 80.01) (xy 132.08 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95acd332-875e-423e-9614-fece04712ca0")
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 175.26 76.20 90)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32daf97f-e144-41f4-98e0-03b5a345958a")
+		(property "Reference" "D61"
+			(at 166.37 76.20 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 162.56 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 175.26 76.20 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "8b44515e-f44a-45a9-b05b-d614d5ec128c")
+		)
+		(pin "4"
+			(uuid "66139875-a6fc-445a-b398-035fa48feaef")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D61")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D63")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D65")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D67")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D69")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D71")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D73")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D75")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 175.26 83.82 90)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7b4886f-8f7e-46ad-aca4-65c833e262ce")
+		(property "Reference" "D61"
+			(at 166.37 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 162.56 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "edddd54d-a14d-4134-841d-d1fbb6319046")
+		)
+		(pin "5"
+			(uuid "7b5f744e-6e8b-40fa-8d76-bdefeb24d334")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D61")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D63")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D65")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D67")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D69")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D71")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D73")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D75")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(junction
+		(at 175.26 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9dd9c58a-727f-457a-b4f8-e904e561223e")
+	)
+	(wire
+		(pts
+			(xy 175.26 80.01) (xy 180.34 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9c4f41-0fd1-422f-97e8-b9a088fc2709")
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 127.00 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "085de119-17ca-4684-95b0-3c09b8003292")
+		(property "Reference" "D62"
+			(at 118.11 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 114.30 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 127.00 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea5c85a1-207c-4134-aa88-0f6e44e18d07")
+		)
+		(pin "6"
+			(uuid "ddbe3827-e36e-438d-aab4-64bf79826318")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D62")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D64")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D66")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D68")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D70")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D72")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D74")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 127.00 190.50 90)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f33135ad-ab46-4b73-815e-564bd1b56870")
+		(property "Reference" "D62"
+			(at 118.11 190.50 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 114.30 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 127.00 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b1be046-7628-4bd1-af56-25ae9cb14dc5")
+		)
+		(pin "6"
+			(uuid "788e880d-b1d0-4d57-b191-75b7a20c7b96")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D62")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D64")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D66")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D68")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D70")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D72")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D74")
+					(unit 2)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D76")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(junction
+		(at 127.00 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c996db9f-61e6-4244-99bc-aa3fdd56656d")
+	)
+	(wire
+		(pts
+			(xy 127.00 186.69) (xy 132.08 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2edf3b-db88-473c-aa0f-3aafcce98e2a")
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 175.26 182.88 90)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78987bd6-766d-43d7-8a54-5e5cd3454a5a")
+		(property "Reference" "D62"
+			(at 166.37 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 162.56 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 175.26 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "56009d19-2a82-4058-a3d1-bacbc169f891")
+		)
+		(pin "4"
+			(uuid "7f4d2e24-296d-484a-80c8-c1ff91dc2322")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D62")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D64")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D66")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D68")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D70")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D72")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D74")
+					(unit 3)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D76")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54SDW")
+		(at 175.26 190.50 90)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3907f193-00f4-4fde-a85d-e94bb5882139")
+		(property "Reference" "D62"
+			(at 166.37 190.50 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54SDW"
+			(at 162.56 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAT54TW_ADW_CDW_SDW_BRW.pdf"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Series Schottky Diode Array 30V 200mA SOT-363"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BAT54SDW-7-F"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C134413"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 175.26 190.50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "61727954-e0fe-449a-a162-3fe50b0c8adb")
+		)
+		(pin "5"
+			(uuid "8edb9b8a-7eb1-4f61-a1b9-29adba697a2b")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "D62")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "D64")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "D66")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "D68")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "D70")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "D72")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "D74")
+					(unit 4)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "D76")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(junction
+		(at 175.26 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1164906-693c-42b4-adff-e79761209f96")
+	)
+	(wire
+		(pts
+			(xy 175.26 186.69) (xy 180.34 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81f2f1aa-454f-49b1-a2fc-1a2f7641533c")
 	)
 )

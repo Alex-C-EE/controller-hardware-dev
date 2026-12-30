@@ -1958,7 +1958,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 134.62 103.5684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +2911,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 134.62 71.8184 90)
 			(show_name no)
 			(do_not_autoplace no)

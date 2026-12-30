@@ -6658,7 +6658,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uf"
+		(property "Value" "10uF"
 			(at 106.68 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6669,7 +6669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 103.8352 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6702,7 +6702,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0603KRX5R7BB475"
+		(property "Part number" "CL21A106KAYNNNE"
 			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6713,7 +6713,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C277476"
+		(property "LCSC#" "C15850"
 			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +6724,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7975,7 +7975,6 @@
 		)
 		(uuid "4bd5af08-d3c7-42f4-bb3d-6e3b5220e1b9")
 	)
-
 	(text "Lattice TN1204: TCK pull-down"
 		(exclude_from_sim no)
 		(at 96.52 110.49 0)

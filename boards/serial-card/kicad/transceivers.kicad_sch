@@ -6396,6 +6396,258 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Pack04_Split"
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "RN"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R_Pack04_Split"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "4 resistor network, parallel topology, split"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R network parallel topology isolated"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_0_1"
+					(rectangle
+						(start 1.016 2.54)
+						(end -1.016 -2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_1_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R1.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R1.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_2_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R2.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R2.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_3_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R3.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R3.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "R_Pack04_Split_4_1"
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "R4.1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "R4.2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
 	)
 	(junction
 		(at 574.04 59.69)
@@ -12435,10 +12687,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 191.77 90)
 		(mirror x)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12446,7 +12698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10e2fc3b-77af-4024-800a-a7312c03cd7f")
-		(property "Reference" "R56"
+		(property "Reference" "RN3"
 			(at 565.15 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +12718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 189.992 90)
 			(hide yes)
 			(show_name no)
@@ -12499,7 +12751,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12510,7 +12762,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12521,7 +12773,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12532,17 +12784,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "bff748a5-e447-4407-9eeb-2bb427f69669")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "5829e7e6-35a3-435c-b56f-c08ab130bb95")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R56")
-					(unit 1)
+					(reference "RN3")
+					(unit 4)
 				)
 			)
 		)
@@ -13838,10 +14090,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 45.72 90)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13849,7 +14101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28363ecb-2e7c-4098-867f-49aec103e689")
-		(property "Reference" "R46"
+		(property "Reference" "RN1"
 			(at 565.15 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13869,7 +14121,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 43.942 90)
 			(hide yes)
 			(show_name no)
@@ -13902,7 +14154,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13913,7 +14165,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13924,7 +14176,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13935,7 +14187,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "19cbdf9d-0d82-477f-b08b-96ec3f2c3cfe")
 		)
 		(pin "2"
@@ -13944,8 +14196,8 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R46")
-					(unit 1)
+					(reference "RN1")
+					(unit 2)
 				)
 			)
 		)
@@ -14105,10 +14357,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 234.95 90)
 		(mirror x)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14116,7 +14368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33d8208f-4939-49c4-a93b-619c6c7809ab")
-		(property "Reference" "R59"
+		(property "Reference" "RN4"
 			(at 565.15 232.156 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14136,7 +14388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 233.172 90)
 			(hide yes)
 			(show_name no)
@@ -14169,7 +14421,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14180,7 +14432,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14191,7 +14443,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14202,17 +14454,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "afe00aea-050d-4cb2-b377-accb89208d96")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "71b8d8b0-9566-4720-9eff-4e84483750a3")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R59")
-					(unit 1)
+					(reference "RN4")
+					(unit 3)
 				)
 			)
 		)
@@ -14332,7 +14584,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 147.32 90)
 		(mirror x)
 		(unit 1)
@@ -14343,7 +14595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3624ae5a-0bbb-490e-bd60-afda40874417")
-		(property "Reference" "R53"
+		(property "Reference" "RN3"
 			(at 565.15 144.526 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14363,7 +14615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 145.542 90)
 			(hide yes)
 			(show_name no)
@@ -14396,7 +14648,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14407,7 +14659,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14418,7 +14670,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14432,13 +14684,13 @@
 		(pin "1"
 			(uuid "b3b32ead-25e8-4f7a-be01-75c88f8cac06")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "c7aedc35-2c34-4a0f-aed8-4a786842375f")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R53")
+					(reference "RN3")
 					(unit 1)
 				)
 			)
@@ -14791,7 +15043,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 30.48 90)
 		(mirror x)
 		(unit 1)
@@ -14802,7 +15054,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d975422-ba99-421b-b109-25c9e27b13f0")
-		(property "Reference" "R45"
+		(property "Reference" "RN1"
 			(at 565.15 27.686 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14822,7 +15074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 28.702 90)
 			(hide yes)
 			(show_name no)
@@ -14855,7 +15107,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14866,7 +15118,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14877,7 +15129,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14891,13 +15143,13 @@
 		(pin "1"
 			(uuid "b41cdedb-aede-4110-a358-bab90137fcfb")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "dae4c65c-048f-47a1-ad39-e7ec1e41afc8")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R45")
+					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -15490,7 +15742,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 205.74 90)
 		(mirror x)
 		(unit 1)
@@ -15501,7 +15753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cbaa5d9-3352-44cc-bc14-369d0891c88e")
-		(property "Reference" "R57"
+		(property "Reference" "RN4"
 			(at 565.15 202.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15521,7 +15773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 203.962 90)
 			(hide yes)
 			(show_name no)
@@ -15554,7 +15806,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -15565,7 +15817,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -15576,7 +15828,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -15590,13 +15842,13 @@
 		(pin "1"
 			(uuid "35d178ca-6a64-4309-826b-4331b6720f26")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "65992c6d-8307-4022-9246-379bbc7f26c1")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R57")
+					(reference "RN4")
 					(unit 1)
 				)
 			)
@@ -16406,10 +16658,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 104.14 90)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16417,7 +16669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65d2f433-b17a-4fab-9381-e847e29b95b5")
-		(property "Reference" "R50"
+		(property "Reference" "RN2"
 			(at 565.15 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16437,7 +16689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -16470,7 +16722,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16481,7 +16733,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16492,7 +16744,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16503,7 +16755,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "ba6dbebe-3d76-4043-be7c-38a088fcdaaa")
 		)
 		(pin "2"
@@ -16512,8 +16764,8 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R50")
-					(unit 1)
+					(reference "RN2")
+					(unit 2)
 				)
 			)
 		)
@@ -17272,10 +17524,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 220.98 90)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17283,7 +17535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76320609-2a7b-4ca9-824e-1af2ce05bfcf")
-		(property "Reference" "R58"
+		(property "Reference" "RN4"
 			(at 565.15 218.186 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17303,7 +17555,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 219.202 90)
 			(hide yes)
 			(show_name no)
@@ -17336,7 +17588,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -17347,7 +17599,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -17358,7 +17610,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -17369,7 +17621,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "5a964242-f299-4cad-9983-b81de0fc4e5c")
 		)
 		(pin "2"
@@ -17378,8 +17630,8 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R58")
-					(unit 1)
+					(reference "RN4")
+					(unit 2)
 				)
 			)
 		)
@@ -18370,7 +18622,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 88.9 90)
 		(mirror x)
 		(unit 1)
@@ -18381,7 +18633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "846662ea-847f-422f-ad98-4acae3f84d00")
-		(property "Reference" "R49"
+		(property "Reference" "RN2"
 			(at 565.15 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18401,7 +18653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 87.122 90)
 			(hide yes)
 			(show_name no)
@@ -18434,7 +18686,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18445,7 +18697,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18456,7 +18708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18470,13 +18722,13 @@
 		(pin "1"
 			(uuid "2ae4c43d-df18-43a0-a187-75533aa17335")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "5360e3c0-f5f5-4f47-9b3c-c68a71a2f8e9")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R49")
+					(reference "RN2")
 					(unit 1)
 				)
 			)
@@ -18675,10 +18927,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 162.56 90)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18686,7 +18938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88603150-ecd3-4f42-8afe-b3b7ae474779")
-		(property "Reference" "R54"
+		(property "Reference" "RN3"
 			(at 565.15 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18706,7 +18958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 160.782 90)
 			(hide yes)
 			(show_name no)
@@ -18739,7 +18991,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18750,7 +19002,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18761,7 +19013,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18772,7 +19024,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "d7333e47-5275-412e-be34-20a5113756fc")
 		)
 		(pin "2"
@@ -18781,8 +19033,8 @@
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R54")
-					(unit 1)
+					(reference "RN3")
+					(unit 2)
 				)
 			)
 		)
@@ -19235,10 +19487,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 118.11 90)
 		(mirror x)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19246,7 +19498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "935d35ed-a2ef-404b-a65d-76bcac078140")
-		(property "Reference" "R51"
+		(property "Reference" "RN2"
 			(at 565.15 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19266,7 +19518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 116.332 90)
 			(hide yes)
 			(show_name no)
@@ -19299,7 +19551,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -19310,7 +19562,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -19321,7 +19573,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -19332,17 +19584,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "e3bd420d-5e6f-40f0-91f6-f09ff03a1c56")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "88169fb7-43dd-4bb9-bc76-86b8ff2ef468")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R51")
-					(unit 1)
+					(reference "RN2")
+					(unit 3)
 				)
 			)
 		)
@@ -19426,10 +19678,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 74.93 90)
 		(mirror x)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19437,7 +19689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c42d3ce-a2ae-4026-9368-131e04cf51ce")
-		(property "Reference" "R48"
+		(property "Reference" "RN1"
 			(at 565.15 72.136 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19457,7 +19709,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 73.152 90)
 			(hide yes)
 			(show_name no)
@@ -19490,7 +19742,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -19501,7 +19753,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -19512,7 +19764,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -19523,17 +19775,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "a92e510b-f8d4-47c9-b356-d17fe19119e2")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "1b6e7e07-4d45-4ef1-9ce1-a4407cc1c13c")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R48")
-					(unit 1)
+					(reference "RN1")
+					(unit 4)
 				)
 			)
 		)
@@ -19693,10 +19945,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 250.19 90)
 		(mirror x)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19704,7 +19956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2e8696a-789d-4542-8677-39cefce50687")
-		(property "Reference" "R60"
+		(property "Reference" "RN4"
 			(at 565.15 247.396 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19724,7 +19976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 248.412 90)
 			(hide yes)
 			(show_name no)
@@ -19757,7 +20009,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -19768,7 +20020,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -19779,7 +20031,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -19790,17 +20042,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "a660c87d-7d4f-40a3-9a82-421e884b21e6")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "d244d8d1-9751-49fc-b820-0f0171d8df1a")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R60")
-					(unit 1)
+					(reference "RN4")
+					(unit 4)
 				)
 			)
 		)
@@ -20519,10 +20771,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 59.69 90)
 		(mirror x)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20530,7 +20782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b40061fa-8e5f-4db6-8532-8351569119aa")
-		(property "Reference" "R47"
+		(property "Reference" "RN1"
 			(at 565.15 56.896 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20550,7 +20802,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 57.912 90)
 			(hide yes)
 			(show_name no)
@@ -20583,7 +20835,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20594,7 +20846,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20605,7 +20857,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20616,17 +20868,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "b51f8c22-4e78-4114-b8df-56dbf747b58d")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "9ae885d3-409f-4274-85ed-757e2513a122")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R47")
-					(unit 1)
+					(reference "RN1")
+					(unit 3)
 				)
 			)
 		)
@@ -21978,10 +22230,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 133.35 90)
 		(mirror x)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21989,7 +22241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0f5993f-8c9d-4eaa-a276-a453d05f17c0")
-		(property "Reference" "R52"
+		(property "Reference" "RN2"
 			(at 565.15 130.556 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22009,7 +22261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 131.572 90)
 			(hide yes)
 			(show_name no)
@@ -22042,7 +22294,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -22053,7 +22305,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -22064,7 +22316,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -22075,17 +22327,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "f9efc6a7-ab39-4e78-9cf3-d9c04cbb3929")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "0f16f2b4-e41f-4b52-a975-038145bd959c")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R52")
-					(unit 1)
+					(reference "RN2")
+					(unit 4)
 				)
 			)
 		)
@@ -23741,10 +23993,10 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 565.15 176.53 90)
 		(mirror x)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23752,7 +24004,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef8890b0-6045-4b76-ae74-613a38cc1e44")
-		(property "Reference" "R55"
+		(property "Reference" "RN3"
 			(at 565.15 173.736 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23772,7 +24024,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0402"
 			(at 565.15 174.752 90)
 			(hide yes)
 			(show_name no)
@@ -23805,7 +24057,7 @@
 				)
 			)
 		)
-		(property "Part number" "RC0402FR-07470RL"
+		(property "Part number" "4D02WGJ0471TCE"
 			(at 565.15 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -23816,7 +24068,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C114877"
+		(property "LCSC#" "C473941"
 			(at 565.15 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -23827,7 +24079,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 565.15 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -23838,17 +24090,17 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "137aaa3d-0c96-4f95-85a5-431dad1b165e")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "ed3a32d8-fbce-4b0e-8a61-7ce0c62ec920")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
-					(reference "R55")
-					(unit 1)
+					(reference "RN3")
+					(unit 3)
 				)
 			)
 		)

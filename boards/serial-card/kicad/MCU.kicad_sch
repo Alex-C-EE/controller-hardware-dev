@@ -8117,7 +8117,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 31.75 102.2984 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11125,7 +11125,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54SLT1G"
+		(property "Value" "LBAT54SLT1G"
 			(at 31.75 134.0484 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13539,7 +13539,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uf"
+		(property "Value" "10uF"
 			(at 25.4 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13550,7 +13550,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 22.5552 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -13583,7 +13583,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0603KRX5R7BB475"
+		(property "Part number" "CL21A106KAYNNNE"
 			(at 21.59 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13594,7 +13594,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C277476"
+		(property "LCSC#" "C15850"
 			(at 21.59 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13605,7 +13605,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 21.59 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13652,7 +13652,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uf"
+		(property "Value" "2.2uF"
 			(at 22.86 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13662,7 +13662,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 26.9748 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13695,7 +13695,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C326606"
+		(property "LCSC#" "C19110"
 			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13728,7 +13728,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13739,7 +13739,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0402KRX5R6BB225"
+		(property "Part number" "CL21B225KAFNNNE"
 			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
