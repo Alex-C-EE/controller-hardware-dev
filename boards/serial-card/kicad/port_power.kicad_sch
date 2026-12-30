@@ -6566,16 +6566,7 @@
 		)
 		(uuid "281fd235-864e-49aa-bb31-d2471810350f")
 	)
-	(wire
-		(pts
-			(xy 400.05 162.56) (xy 400.05 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28550433-e3d1-4e56-b34c-07177884cf7a")
-	)
+
 	(wire
 		(pts
 			(xy 133.35 405.13) (xy 132.08 405.13)
@@ -7136,16 +7127,7 @@
 		)
 		(uuid "432c0fab-5983-47f2-8844-ffd3809d4a60")
 	)
-	(wire
-		(pts
-			(xy 93.98 287.02) (xy 93.98 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4418bcf1-40c6-42d6-825b-16652f67adee")
-	)
+
 	(wire
 		(pts
 			(xy 228.6 448.31) (xy 238.76 448.31)
@@ -7156,16 +7138,7 @@
 		)
 		(uuid "445be878-5efe-47a7-ae52-0372d0d34ca7")
 	)
-	(wire
-		(pts
-			(xy 97.79 161.29) (xy 97.79 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4479256f-929b-4c55-b155-4aaa05970c26")
-	)
+
 	(wire
 		(pts
 			(xy 549.91 80.01) (xy 561.34 80.01)
@@ -7756,16 +7729,7 @@
 		)
 		(uuid "648498f0-a9c8-4a25-9691-5efa8919ab46")
 	)
-	(wire
-		(pts
-			(xy 391.16 287.02) (xy 391.16 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64ba2c12-70f2-4953-af18-28eb3a8bd762")
-	)
+
 	(wire
 		(pts
 			(xy 175.26 129.54) (xy 199.39 129.54)
@@ -35415,5 +35379,542 @@
 			(justify right bottom)
 		)
 		(uuid "b2ea0245-94b8-41fc-8e5f-ec8c670d0969")
+	)
+
+	(wire
+		(pts
+			(xy 97.79 144.78) (xy 97.79 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d105d17-dbc3-40bf-858c-866f26e78275")
+	)
+	(wire
+		(pts
+			(xy 97.79 156.21) (xy 97.79 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b57382c2-0e06-4267-b2e1-a964714bef5a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 97.79 152.40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a904c1e5-b6fc-4b6b-8330-01f43745743b")
+		(property "Reference" "R488"
+			(at 95.25 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 95.25 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7K 1% 0402 CS ADC protection"
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-074K7L"
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105871"
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 97.79 152.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "065fe8f4-0fa3-4b08-b460-03514091962d")
+		)
+		(pin "2"
+			(uuid "a642e12b-54db-4d91-a997-3f814799529e")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "R488")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 93.98 269.24) (xy 93.98 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad836169-f109-481e-a361-2c7a423aa08c")
+	)
+	(wire
+		(pts
+			(xy 93.98 281.94) (xy 93.98 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f81d68-fcc5-4ee2-863b-96e70336bc7a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 93.98 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a0b65ce-2596-41a2-84f4-d1ca2a71fc64")
+		(property "Reference" "R489"
+			(at 91.44 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 91.44 279.40 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7K 1% 0402 CS ADC protection"
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-074K7L"
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105871"
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 93.98 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e4be839-564a-43f2-beea-04b972b731e1")
+		)
+		(pin "2"
+			(uuid "339b579c-591c-4172-a12c-fe634fa39502")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "R489")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 391.16 269.24) (xy 391.16 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb305664-c5a1-42f4-938a-f00c9a8bec17")
+	)
+	(wire
+		(pts
+			(xy 391.16 281.94) (xy 391.16 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e6cbc6-a60b-430d-a4a7-4021764f94ad")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 391.16 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87f576c0-bdc6-4236-870b-b4ade51e7be4")
+		(property "Reference" "R490"
+			(at 388.62 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 388.62 279.40 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7K 1% 0402 CS ADC protection"
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-074K7L"
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105871"
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 391.16 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26710647-2e0b-43c1-9e2e-02c7bff70ee1")
+		)
+		(pin "2"
+			(uuid "265b6ad9-a2ea-4ccd-a8df-a1910717f8c6")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "R490")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 400.05 144.78) (xy 400.05 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b50f48-263e-467d-b60f-8e369bdc7d9c")
+	)
+	(wire
+		(pts
+			(xy 400.05 157.48) (xy 400.05 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d871ba2-9aa9-4277-95eb-01752854c9b2")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 400.05 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a590d6d5-168a-4cf0-aa90-a942c84eb19e")
+		(property "Reference" "R491"
+			(at 397.51 152.40 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 397.51 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7K 1% 0402 CS ADC protection"
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-074K7L"
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105871"
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 400.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d08b1474-eb23-4ea8-9ec0-3814d984ca5a")
+		)
+		(pin "2"
+			(uuid "9bb11e34-76ab-42e0-b6c5-45ed4123428c")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "R491")
+					(unit 1)
+				)
+			)
+		)
 	)
 )
