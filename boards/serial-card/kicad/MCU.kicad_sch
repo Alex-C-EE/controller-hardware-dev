@@ -7860,7 +7860,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uf"
+		(property "Value" "10uF"
 			(at 148.59 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7871,7 +7871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 145.7452 127 0)
 			(hide yes)
 			(show_name no)
@@ -7893,7 +7893,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 10uF 25V X5R 10% 0805 (VCAP1 >=4.7uF eff at 1.2V)"
 			(at 144.78 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7904,7 +7904,7 @@
 				)
 			)
 		)
-		(property "Part number" "CC0402MRX5R6BB475"
+		(property "Part number" "CL21A106KAYNNNE"
 			(at 144.78 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7915,7 +7915,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C469468"
+		(property "LCSC#" "C15850"
 			(at 144.78 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7926,7 +7926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 144.78 123.19 0)
 			(hide yes)
 			(show_name no)
