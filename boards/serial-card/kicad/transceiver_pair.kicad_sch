@@ -4140,16 +4140,7 @@
 		)
 		(uuid "6da3e25a-3266-4538-a357-7d052596ea07")
 	)
-	(wire
-		(pts
-			(xy 266.7 62.23) (xy 278.13 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73c4c8ae-f166-434a-a57f-95a964fe9b59")
-	)
+
 	(wire
 		(pts
 			(xy 208.28 135.89) (xy 213.36 135.89)
@@ -4570,16 +4561,7 @@
 		)
 		(uuid "ce2b112a-3e16-449b-9728-86e1c23675f4")
 	)
-	(wire
-		(pts
-			(xy 266.7 132.08) (xy 278.13 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf10a889-e431-439c-83bf-f5d74a842d67")
-	)
+
 	(wire
 		(pts
 			(xy 285.75 109.22) (xy 285.75 111.76)
@@ -17146,5 +17128,326 @@
 			(justify left bottom)
 		)
 		(uuid "4a1af0ab-571c-4f60-899c-78508386576a")
+	)
+
+	(wire
+		(pts
+			(xy 266.70 62.23) (xy 267.97 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91c8f71a-6145-42e8-951f-e9af6235ea5a")
+	)
+	(wire
+		(pts
+			(xy 275.59 62.23) (xy 278.13 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bea10eae-b248-4b60-8771-ba279143ae5d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 271.78 62.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b23f871-ea0f-4498-ac22-4b1901946426")
+		(property "Reference" "R493"
+			(at 271.78 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 271.78 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 330R 1% 0402 RS-485 RO turnaround contention limiter"
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07330RL"
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105875"
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 271.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2b3e469-f3b7-42d8-846c-6f5d6c8885ff")
+		)
+		(pin "2"
+			(uuid "581d768d-d9cf-4714-a741-8df9c8105fd2")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "R493")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "R495")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "R497")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "R499")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "R501")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "R503")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "R505")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "R507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 266.70 132.08) (xy 267.97 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "847e1582-920c-4377-b440-e529c3da8133")
+	)
+	(wire
+		(pts
+			(xy 275.59 132.08) (xy 278.13 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ccf82ff-ab87-460f-b3e6-e0b3f4fe39b8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 271.78 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3af67025-3a8f-4fba-a07a-f206c66a6b1c")
+		(property "Reference" "R494"
+			(at 271.78 127.00 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 271.78 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 330R 1% 0402 RS-485 RO turnaround contention limiter"
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07330RL"
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105875"
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 271.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7046ded3-f3f3-4eb2-afbd-862d3d8cf078")
+		)
+		(pin "2"
+			(uuid "d095a253-8098-415d-914a-9348915dfe8d")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f3c74456-cf6e-423e-b038-298a9ae8042e"
+					(reference "R494")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/45c1de52-223e-4e84-8399-9ffd3c1e64dc"
+					(reference "R496")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/98dad372-708f-464b-be31-9c623a617078"
+					(reference "R498")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/5e76ed00-ada5-4afb-837d-9961dfead486"
+					(reference "R500")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/975f802b-af5a-428d-ae89-6e32886b46a8"
+					(reference "R502")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/37a3b7ea-1197-4010-a3a6-7fc4517c3b0c"
+					(reference "R504")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/82b4e719-8d27-425a-a650-404ac159643c"
+					(reference "R506")
+					(unit 1)
+				)
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/f6eb59b1-b0af-432b-bc44-f85bb25a19a0"
+					(reference "R508")
+					(unit 1)
+				)
+			)
+		)
 	)
 )
