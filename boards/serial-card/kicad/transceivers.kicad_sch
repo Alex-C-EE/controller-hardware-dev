@@ -24354,85 +24354,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 223.52 180)
-			(uuid "154b1535-63de-44df-9137-15619ff09944")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "75656f3a-db84-4cc1-98f0-15cce2f7c62f")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 226.06 180)
-			(uuid "24bbdf51-469e-4159-896c-ec19f5803708")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "20302c24-9236-459b-8757-c7ace99a09ac")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 228.6 180)
-			(uuid "e978bc32-e027-40b6-847f-715cdd2141a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 231.14 180)
-			(uuid "5a2b00b8-b1b1-4c3f-b137-3db762455f0f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "9a42be69-2b56-4b1b-94bb-902a6641d73b")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 233.68 180)
-			(uuid "917a89f2-f543-4641-a513-69fbd2ae4ba7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 236.22 180)
-			(uuid "2ee050b0-5d18-4a0b-b5f1-08c281ae9eb7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 238.76 180)
-			(uuid "85e4caae-cdd4-42a7-ab9f-f16ce0e0fc62")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 241.3 180)
-			(uuid "978c222a-118b-4a8e-b47a-87e4f7e5a2cd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "e374581c-4b7a-4224-b8ec-47221ca6099c")
 		)
 		(instances
 			(project "Serial Module"
@@ -24560,85 +24528,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 71.12 180)
-			(uuid "c0488ae0-2254-4d72-b175-f96e5b0cc9f5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "aa2f3de9-83d1-435a-be1c-946ce02bb3d9")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 73.66 180)
-			(uuid "1e2a24ae-c430-47b2-9ea8-ed921b21f0b4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "19fb9154-8c47-4199-bc1f-3b380d814693")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 76.2 180)
-			(uuid "d129c0ee-82aa-436b-bee4-00c9f725e1bf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 78.74 180)
-			(uuid "b3b370cf-0e3e-4ccb-b907-95daa83ac03a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "c6f80c5d-ebf4-483b-862a-a1ef9f1dc5fd")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 81.28 180)
-			(uuid "f0a1e2f2-4f81-43ce-8cd3-a433a531371b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 83.82 180)
-			(uuid "c92c7346-2842-4737-8825-ed2d991ff83c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 86.36 180)
-			(uuid "18f8c0e4-1b65-4e60-86c0-9601944192d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 88.9 180)
-			(uuid "3b930078-35da-41a7-ad40-e12806ab09d0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "f63abe63-e7d7-42f1-8f78-f85c82159da1")
 		)
 		(instances
 			(project "Serial Module"
@@ -25372,85 +25308,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 147.32 180)
-			(uuid "5bbcd87b-5f80-49c1-9ff3-f4b9edb1cc7f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "fc981f40-3547-4974-bc58-0990d58dc02f")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 149.86 180)
-			(uuid "0dfaeb05-f479-40ce-ac93-ba54e5a11abf")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "ff169469-062c-4146-a84f-21c262ec9be0")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 152.4 180)
-			(uuid "21ee6206-b87b-4b43-af0a-74f5f97eed53")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 154.94 180)
-			(uuid "8bf63000-9183-4be7-8ea7-516ed2c2ae53")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "7b054ff4-2098-4dd8-b91b-6ce6339720d3")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 157.48 180)
-			(uuid "2bb8828d-0baf-4e2d-b2ce-cbdb68403a09")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 160.02 180)
-			(uuid "fa9725b1-a2f9-46e9-a3ed-7d7b4a063e3a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 162.56 180)
-			(uuid "b270554f-ae54-4af7-9862-11e36fbe54cc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 165.1 180)
-			(uuid "112bde23-cb72-4bfb-9de8-f3c31b52597e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "d6aca584-12db-4f45-85c3-f2c7d81026f7")
 		)
 		(instances
 			(project "Serial Module"
@@ -25578,85 +25482,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 261.62 180)
-			(uuid "7599ce6d-fe20-4e29-8356-b19ddc9aa65d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "add47ff2-e3e7-4df3-9228-07d55c09893b")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 264.16 180)
-			(uuid "21407e04-51b8-4f08-9174-804c2bf5848d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "f6bc47ec-dcf8-4b06-9e63-f2ae84d36cf6")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 266.7 180)
-			(uuid "ccab09a2-a7bb-440a-87bc-345b515c716e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 269.24 180)
-			(uuid "00802aee-872d-4454-b684-9611e79c333e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "7999ae29-6b60-43bf-a55d-95e6e936ce21")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 271.78 180)
-			(uuid "84e63de0-6f40-4a2c-ac38-deadfa6c2002")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 274.32 180)
-			(uuid "d726faaa-88db-47fe-bf1c-b2740c441ff8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 276.86 180)
-			(uuid "18151118-1285-48a6-ad14-49266a5ce945")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 279.4 180)
-			(uuid "42b9b643-66c2-4053-ba49-ecfd9926f4fa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "59f303a8-297d-4f06-899d-95316e3ce715")
 		)
 		(instances
 			(project "Serial Module"
@@ -25784,85 +25656,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 185.42 180)
-			(uuid "9fcc4ab9-5ffa-4436-b9a1-f543789d9c8c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "e4303abc-07d7-4655-9393-08f99e15e02d")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 187.96 180)
-			(uuid "d273f9e6-a8d1-425a-8af4-13ff74ac653c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "1514bbc1-21e9-418e-8bda-0f5cafd9c9d0")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 190.5 180)
-			(uuid "a45908fc-4153-4537-9834-417ca8f45259")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 193.04 180)
-			(uuid "3b2fe943-204d-4297-a1da-573f7d02e86d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "1a86a697-dc5f-4e94-9e74-02e6220a6a0c")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 195.58 180)
-			(uuid "f9e46165-166d-4d7e-9a75-594f21bb8884")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 198.12 180)
-			(uuid "db5ed68d-b9b8-492b-950e-109eea8885b9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 200.66 180)
-			(uuid "eff9c5ff-a07f-46a9-8af8-e807519d89cb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 203.2 180)
-			(uuid "ad50c925-b003-4424-943e-3fed1fb8b9fd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "e04564f9-4765-4f25-bd95-64684866cf3a")
 		)
 		(instances
 			(project "Serial Module"
@@ -25990,85 +25830,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 109.22 180)
-			(uuid "44b57917-9cb3-438e-a634-5747b605de3d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "7c26838c-8201-4038-8009-88ce9449be7a")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 111.76 180)
-			(uuid "a2008dc4-5512-4c79-adcd-9505da8e326a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "ca64ca9a-eb0c-4bd0-a407-d2567365f39d")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 114.3 180)
-			(uuid "04f74634-6649-4cd2-9dfd-03284d7ba15c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 116.84 180)
-			(uuid "38c353e0-dbc7-49d9-947b-a77e24c194a0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "0cae0200-10ff-4198-add1-a5fc16d65112")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 119.38 180)
-			(uuid "81c87bbc-babb-40d7-920f-d335b0cae60a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 121.92 180)
-			(uuid "71c1236b-d9da-4e60-84dc-3b40572c0bb5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 124.46 180)
-			(uuid "23b26e12-5138-475d-8327-4491e89ebfad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 127 180)
-			(uuid "427053cb-3b2f-41e8-971c-962dcd7f7a5a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "ca2b1cf8-21f7-4cb3-929f-8ddf0bf9d76e")
 		)
 		(instances
 			(project "Serial Module"
@@ -26462,85 +26270,53 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 33.02 180)
-			(uuid "0e54a38e-8eef-4e69-84ca-271a3e21003d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "d24b06fd-2051-4e53-a12b-a5f905835122")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 35.56 180)
-			(uuid "828d6322-3fd9-4ecd-8924-c46ec9f19774")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "a4ca5bf3-96d0-43d8-9777-624658dc0149")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 38.1 180)
-			(uuid "0b24aaf1-7faa-4dba-952c-7f4130d1a14c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 40.64 180)
-			(uuid "f3c89bda-2798-4acc-95c2-f44d555d4a7b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "f854c8a6-359b-4708-b311-0baa3cbae9c2")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 43.18 180)
-			(uuid "1752f166-72ae-428b-b5dc-ca62bf4e28d2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 45.72 180)
-			(uuid "1492215a-ae1d-4532-99ec-30910b0a20e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 48.26 180)
-			(uuid "5626bc28-af3a-49f5-bc05-484faafc9944")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 50.8 180)
-			(uuid "8a0f95c7-824b-4c7f-b7cd-27d2b5b0a62e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "545bbc16-4761-4b2f-84b6-04c81a5c24af")
 		)
 		(instances
 			(project "Serial Module"
@@ -26668,1370 +26444,58 @@
 				(justify left)
 			)
 		)
-		(pin "1BIAS-_DATA" input
+		
+		
+		
+		
+		
+		
+		
+		
+		(pin "1BIAS_NORM" input
 			(at 367.03 299.72 180)
-			(uuid "3cacd492-be5e-490e-9e93-716a075c1ca7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "0534f42e-22af-4613-a515-57b4b104f122")
 		)
-		(pin "1BIAS-_OE_N" input
+		(pin "1BIAS_INV" input
 			(at 367.03 302.26 180)
-			(uuid "0b49a6da-8288-4ed3-ae0d-194a44585e95")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "59fa343a-8c12-4886-a0e1-ef2cc3444f60")
 		)
-		(pin "1BIAS+_DATA" input
-			(at 367.03 304.8 180)
-			(uuid "5d09dbef-e464-47b7-ae5a-39c4c4adad57")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1BIAS+_OE_N" input
+		(pin "2BIAS_NORM" input
 			(at 367.03 307.34 180)
-			(uuid "b4bb8418-e90d-49a0-97ee-f27bcc939c37")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "1d0da250-f17e-4a18-bb4b-b0525ae76bd3")
 		)
-		(pin "2BIAS-_DATA" input
+		(pin "2BIAS_INV" input
 			(at 367.03 309.88 180)
-			(uuid "d9c425b5-56ef-46f2-86bf-2b0b268b74fb")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-		)
-		(pin "2BIAS-_OE_N" input
-			(at 367.03 312.42 180)
-			(uuid "62784126-dd41-47ee-8dbf-28fa707e84fe")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_DATA" input
-			(at 367.03 314.96 180)
-			(uuid "23f9cc51-c768-4cdd-a383-a32ed185297c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2BIAS+_OE_N" input
-			(at 367.03 317.5 180)
-			(uuid "3ecb7b73-6ae5-4f00-933d-a7b8bd2c0c2d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(uuid "8437d5e1-f1ba-4226-b8f9-522a285c976e")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
 					(page "13")
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3a7e60f9-f7f7-43cf-ace1-e28ae41126e2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 223.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 226.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50b449d5-c141-46e8-80f9-5e955d49fee3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 226.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 228.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "02d9c013-ef55-4a71-87d6-53110c2e8cf4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 228.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 231.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "24784ffe-6290-4d84-9525-b4fea9f21fb3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 231.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 233.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b785c118-fa9d-46ef-9203-de220e291e16")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 233.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 236.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f8444caa-e1f2-4fe6-849f-9d67f751e87e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 236.22 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 238.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d9ed6b07-b0fb-4be3-b601-705e306c46ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 238.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_6_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 241.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "244337cb-aaf4-4d88-ae3c-4786c390eb78")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 241.3 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0e5e502a-880f-41fb-a5eb-6303ae46f353")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7bd7609-2307-4035-87b3-8d85e1be7255")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a031cbd-28d9-4ce1-a1ef-b37cdd02f7c9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e67870aa-6d14-4b75-942f-ff5d5852587f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 78.74 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "282d0595-1d3f-4371-b9a6-efaddf674065")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ff361fbe-e79e-4106-9215-6bab74452e29")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8f2aad7e-9e47-4cc0-ae42-0df1dfa665c0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 86.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_2_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f9bf1863-4d20-4316-afe3-430d212803d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "28bbf01d-6ed3-4051-909a-d1576cb63c20")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "635ad79e-c79c-4e42-980e-d388bb361b62")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 149.86 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3419b7b5-182b-4863-ac81-4b28acbd2851")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9ce0de78-4cc1-4362-bad6-d398b609be3e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 154.94 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d734ceb-8e54-495e-b492-3a031da1af83")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "23bacc73-11d4-4778-9fc7-a4937131d6d9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c72cd3f0-bdb7-4883-9f77-4eb00a737672")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_4_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 165.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c906a57f-9664-406e-9402-3dffa6d164ea")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 261.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "46b9f743-a3a0-4673-ac69-02342fa0db55")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 261.62 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 264.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ac21f8c5-e561-4e2f-911e-da6147d196d7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 264.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 266.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "849cb2cf-6f01-4bd8-a224-36962b08c47c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 266.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 269.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8ad657f3-eb37-4517-bdde-f3e065197b72")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 269.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 271.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "329b5b9b-0dfd-4036-9aca-eb462fe1046d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 271.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 274.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e6bba5cf-ae34-456a-8077-1cb68645bfb1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 274.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 276.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ae6f8981-bc2d-428f-aad4-0f77d10d4ffc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 276.86 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_7_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 279.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7ba0896-1a04-4b8e-9d19-2852649d18d1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "141b3c63-73c2-4aa2-bcff-caa6e42f1474")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 185.42 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "203923db-3931-4cae-a1dc-70dc633e8ee1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 187.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "864e7043-0d03-4904-9a3d-b19cc88d836f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 190.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "332c36e6-df3b-4dc5-91d3-d007d1c3223d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 193.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 195.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0ea2fe9a-589a-4f2f-8ce0-159c60550663")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 198.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "37155f11-c53c-4b81-8a3e-9390eab2409f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 198.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 200.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5560a688-d512-4e15-b373-5227875bd4dd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 200.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_5_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 203.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e91e5b57-b922-40b0-b27b-453cdb33b360")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 203.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf37dac4-ee18-4e8b-be5d-bde4e64005d1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 109.22 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "82dfb60a-67d5-4c11-9314-32d58a8f38c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "654d0f1d-ca6a-4851-b616-8e9e198c6a38")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 114.3 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2150feb5-accf-4389-a890-8279c1816710")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 116.84 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eaa1d502-6a2c-4325-99b6-68ed88c4ca2a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5084b81e-a648-45c7-a379-a59bc9766c0a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e9b55ec3-66af-4fa3-8183-7b2000dcfdf1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_3_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c9e0dbfc-31a1-4f81-9d65-5419c8715043")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 127 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 33.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b940a262-36f8-446f-919b-bbb94221aa1b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 33.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8be5bece-554d-4b3f-8fa2-7a5723f0bb3a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "16dc8054-6559-4e8f-9e96-87cf89b71e4a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 38.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a824af82-1f24-4892-9108-12db827df5ac")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "18b314f3-d482-466d-bb58-c43e7043dbb3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 43.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0afa1a11-e7f8-4b54-be9f-39c6d759b401")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6da111bb-60ab-4211-8c29-924279893eca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 48.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_1_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a095d6d3-6afe-4fd7-a4be-68967f1ed8ec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_1BIAS-_DATA"
-		(shape input)
-		(at 367.03 299.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "20cb54a4-221c-4743-8ae6-b6dc0bafae9b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 299.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_1BIAS-_OE_N"
-		(shape input)
-		(at 367.03 302.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7632a601-7a3a-4dd9-8eb1-be48702544d9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 302.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_1BIAS+_DATA"
-		(shape input)
-		(at 367.03 304.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "edd77ba4-4e55-419c-bf87-7dc7f5569202")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 304.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_1BIAS+_OE_N"
-		(shape input)
-		(at 367.03 307.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6ec665c7-56f8-4b7f-87c3-0fcd490a2632")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 307.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_2BIAS-_DATA"
-		(shape input)
-		(at 367.03 309.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e77a88af-f1ee-477f-b633-c1a9e85c31fe")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 309.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_2BIAS-_OE_N"
-		(shape input)
-		(at 367.03 312.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4e0a1a16-ef1c-4c4e-befb-ca7803140875")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 312.42 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_2BIAS+_DATA"
-		(shape input)
-		(at 367.03 314.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6104b4fd-adae-4686-9142-dd953f50c6d7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 314.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PORT_8_2BIAS+_OE_N"
-		(shape input)
-		(at 367.03 317.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "89307cdd-3871-46eb-bf94-cb1e9f3b2b42")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 367.03 317.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -28203,6 +26667,678 @@
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9"
 					(page "21")
+				)
+			)
+		)
+	)
+	(global_label "PORT_6_1BIAS_NORM"
+		(shape input)
+		(at 367.03 223.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b055cd5-e433-4e68-b9f7-587dc1ce42ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_6_1BIAS_INV"
+		(shape input)
+		(at 367.03 226.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "618afee3-9242-4d83-98f6-d6a04b5fadca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 226.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_6_2BIAS_NORM"
+		(shape input)
+		(at 367.03 231.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2f802fe0-e93b-415b-9227-c3872cda5bf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_6_2BIAS_INV"
+		(shape input)
+		(at 367.03 233.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d6f0c93-a255-4ed6-b0bd-4f8e2754cc9b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_2_1BIAS_NORM"
+		(shape input)
+		(at 367.03 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e197ee5-eaa9-48f4-8a75-90b8ca3edd37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_2_1BIAS_INV"
+		(shape input)
+		(at 367.03 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "27ee12e7-5533-4ff2-bdcf-224f8927c4ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_2_2BIAS_NORM"
+		(shape input)
+		(at 367.03 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a6072a96-f555-4a9e-a382-46478d735a31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_2_2BIAS_INV"
+		(shape input)
+		(at 367.03 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d3cafb8-a36c-4711-ad76-f8eaa52f12df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_4_1BIAS_NORM"
+		(shape input)
+		(at 367.03 147.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43e9bc80-a6d3-4d40-add1-caa4304460b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_4_1BIAS_INV"
+		(shape input)
+		(at 367.03 149.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d9858b0-f09c-480f-a7d5-919e3f2a2644")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_4_2BIAS_NORM"
+		(shape input)
+		(at 367.03 154.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dcb60b6c-888e-4655-b219-1e389e56745e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_4_2BIAS_INV"
+		(shape input)
+		(at 367.03 157.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b58ba2b-082a-4324-b3c0-06a5bd0fbe50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_7_1BIAS_NORM"
+		(shape input)
+		(at 367.03 261.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28357b85-08c7-4924-b2dd-adc9e48df7b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 261.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_7_1BIAS_INV"
+		(shape input)
+		(at 367.03 264.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4902164-3bf8-459f-9441-c242a4531ec3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 264.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_7_2BIAS_NORM"
+		(shape input)
+		(at 367.03 269.24 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f695a35-c297-4feb-8809-e7bf2a09a0fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 269.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_7_2BIAS_INV"
+		(shape input)
+		(at 367.03 271.78 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dad7714c-f753-487e-84cc-eca02f614ceb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_5_1BIAS_NORM"
+		(shape input)
+		(at 367.03 185.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b15e707-396c-4fc2-a20d-582cbfeb0a27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_5_1BIAS_INV"
+		(shape input)
+		(at 367.03 187.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "467147c5-bcd0-4321-84e1-26437c6fa937")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_5_2BIAS_NORM"
+		(shape input)
+		(at 367.03 193.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75d34133-a9f2-4ff7-a6e0-995c9e24340c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_5_2BIAS_INV"
+		(shape input)
+		(at 367.03 195.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23bb91ce-b80d-4307-8515-238e4bdad4ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_3_1BIAS_NORM"
+		(shape input)
+		(at 367.03 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c342b89-3150-4d5a-bff7-1c55cc237aa5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_3_1BIAS_INV"
+		(shape input)
+		(at 367.03 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b6ca01e6-4380-4c51-b78c-14586dac64d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_3_2BIAS_NORM"
+		(shape input)
+		(at 367.03 116.84 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "929b7644-b7ff-488d-9e18-f4298fe02617")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_3_2BIAS_INV"
+		(shape input)
+		(at 367.03 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6958abd1-5c43-498c-97e8-e56941e8568f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_1_1BIAS_NORM"
+		(shape input)
+		(at 367.03 33.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "269ff184-8a92-4c56-abd8-e7b43a86eece")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 33.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_1_1BIAS_INV"
+		(shape input)
+		(at 367.03 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cd3272c3-fb68-497c-a01a-43edf1c820bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_1_2BIAS_NORM"
+		(shape input)
+		(at 367.03 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "653b09f8-9cef-4bda-9b10-e461a2cf558d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_1_2BIAS_INV"
+		(shape input)
+		(at 367.03 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b16d07c5-34a1-43b9-b6be-4953f0e07d40")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_8_1BIAS_NORM"
+		(shape input)
+		(at 367.03 299.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "52e29a0d-4e24-4dc0-b1b0-cf77e516c478")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 299.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_8_1BIAS_INV"
+		(shape input)
+		(at 367.03 302.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "993bbaf5-b41c-4f87-8e06-175cecb56695")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 302.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_8_2BIAS_NORM"
+		(shape input)
+		(at 367.03 307.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bfc89c13-c74c-4205-8d97-cee6b87a1994")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 307.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PORT_8_2BIAS_INV"
+		(shape input)
+		(at 367.03 309.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "97e5a7e9-409f-4abc-be96-309b554474ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 309.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
