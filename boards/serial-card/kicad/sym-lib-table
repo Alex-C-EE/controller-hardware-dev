@@ -4,5 +4,4 @@
   (lib (name "HC-RJ45-059D-2x4-2-04")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/symbols/HC-RJ45-059D-2x4-2-04.kicad_sym")(options "")(descr ""))
   (lib (name "LCMXO2-640HC-4TG100I")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/symbols/LCMXO2-640HC-4TG100I.kicad_sym")(options "")(descr ""))
   (lib (name "TPS274160B")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/symbols/TPS274160B .kicad_sym")(options "")(descr ""))
-  (lib (name "TPS4HC120")(type "KiCad")(uri "${KIPRJMOD}/TPS4HC120.kicad_sym")(options "")(descr ""))
 )
