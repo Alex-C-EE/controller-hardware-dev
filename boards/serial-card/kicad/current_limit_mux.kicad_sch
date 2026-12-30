@@ -3093,4 +3093,16 @@
 		)
 		(uuid "ab381947-86f6-457e-bcdd-7e733eaed0a8")
 	)
+
+	(text "POWER BUDGET NOTE (Deferred P1-4):\nTaps allow up to 4.0 A/ch (0.25 + 0.25 + 0.50 + 1.00 + 2.00 A), but hardware limits are:\n- U65 (+5V_PORT buck): 2 A total across VL_BANK_1 + VL_BANK_2 (drop-in 3 A option: LMR51430)\n- JP1-JP4 bank shunts: 3 A/bank; D8-D27 (SS34): 3 A/ch; TPS274160B: ~2 A/ch (~4 A/pkg).\nEnforce aggregate limits in firmware or rescale taps to 0.125-2.0 A in next rev."
+		(exclude_from_sim no)
+		(at 55.88 165.10 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d0493b2-a0b1-419c-a6ec-dacd1aad10db")
+	)
 )

@@ -11406,7 +11406,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 575.6275 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11416,7 +11416,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 575.31 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11438,7 +11438,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 575.31 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11449,7 +11449,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 575.31 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11460,7 +11460,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 575.31 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11471,7 +11471,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 575.31 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12759,7 +12759,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 292.4175 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12769,7 +12769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 292.1 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12791,7 +12791,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 292.1 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12802,7 +12802,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 292.1 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12813,7 +12813,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 292.1 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12824,7 +12824,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 292.1 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -14738,7 +14738,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 254.3175 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14748,7 +14748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -14770,7 +14770,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -14781,7 +14781,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -14792,7 +14792,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -14803,7 +14803,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -15168,7 +15168,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 267.97 201.6124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15179,7 +15179,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 265.43 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -15201,7 +15201,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 265.43 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -15212,7 +15212,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 265.43 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -15223,7 +15223,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 265.43 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -15234,7 +15234,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 265.43 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -15679,7 +15679,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 292.4175 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15689,7 +15689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 292.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15711,7 +15711,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 292.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15722,7 +15722,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 292.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15733,7 +15733,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 292.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15744,7 +15744,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 292.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16200,7 +16200,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 267.0175 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16210,7 +16210,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 266.7 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16232,7 +16232,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 266.7 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16243,7 +16243,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 266.7 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16254,7 +16254,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 266.7 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16265,7 +16265,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 266.7 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16595,7 +16595,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 254.3175 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16605,7 +16605,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16627,7 +16627,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16638,7 +16638,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16649,7 +16649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16660,7 +16660,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17881,7 +17881,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 588.3275 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17891,7 +17891,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 588.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17913,7 +17913,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 588.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17924,7 +17924,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 588.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17935,7 +17935,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 588.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17946,7 +17946,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 588.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18083,7 +18083,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 550.2275 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18093,7 +18093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 549.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18115,7 +18115,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 549.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18126,7 +18126,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 549.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18137,7 +18137,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 549.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18148,7 +18148,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 549.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -19732,7 +19732,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 588.3275 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19742,7 +19742,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 588.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19764,7 +19764,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 588.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19775,7 +19775,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 588.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19786,7 +19786,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 588.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19797,7 +19797,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 588.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -20050,7 +20050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 267.97 77.1524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20061,7 +20061,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 265.43 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20083,7 +20083,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 265.43 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20094,7 +20094,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 265.43 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -20105,7 +20105,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 265.43 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -20116,7 +20116,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 265.43 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -20368,7 +20368,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 279.7175 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20378,7 +20378,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 279.4 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -20400,7 +20400,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 279.4 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -20411,7 +20411,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 279.4 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -20422,7 +20422,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 279.4 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -20433,7 +20433,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 279.4 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -21053,7 +21053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 563.88 77.1524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21064,7 +21064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 561.34 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21086,7 +21086,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 561.34 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21097,7 +21097,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 561.34 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -21108,7 +21108,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 561.34 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -21119,7 +21119,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 561.34 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -25914,7 +25914,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 563.88 201.6124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25925,7 +25925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 561.34 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -25947,7 +25947,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 561.34 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -25958,7 +25958,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 561.34 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -25969,7 +25969,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 561.34 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -25980,7 +25980,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 561.34 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -26039,7 +26039,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 575.6275 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26049,7 +26049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 575.31 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -26071,7 +26071,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 575.31 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -26082,7 +26082,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 575.31 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -26093,7 +26093,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 575.31 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -26104,7 +26104,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 575.31 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -27675,7 +27675,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 267.0175 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27685,7 +27685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 266.7 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -27707,7 +27707,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 266.7 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -27718,7 +27718,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 266.7 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -27729,7 +27729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 266.7 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -27740,7 +27740,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 266.7 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -28480,7 +28480,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 562.9275 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28490,7 +28490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 562.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28512,7 +28512,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 562.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28523,7 +28523,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 562.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28534,7 +28534,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 562.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28545,7 +28545,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 562.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -29238,7 +29238,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 562.9275 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29248,7 +29248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 562.61 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29270,7 +29270,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 562.61 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29281,7 +29281,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 562.61 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29292,7 +29292,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 562.61 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29303,7 +29303,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 562.61 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -31132,7 +31132,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 279.7175 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31142,7 +31142,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 279.4 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31164,7 +31164,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 279.4 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31175,7 +31175,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 279.4 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31186,7 +31186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 279.4 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31197,7 +31197,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 279.4 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31334,7 +31334,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS34"
 			(at 550.2275 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31344,7 +31344,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 549.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -31366,7 +31366,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Schottky Diode 40V 3A SMA (DO-214AC)"
 			(at 549.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -31377,7 +31377,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C908664"
+		(property "LCSC#" "C8678"
 			(at 549.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -31388,7 +31388,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOODWORK"
+		(property "Manufacturer" "MDD"
 			(at 549.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -31399,7 +31399,7 @@
 				)
 			)
 		)
-		(property "Part number" "K24"
+		(property "Part number" "SS34"
 			(at 549.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -37850,5 +37850,17 @@
 				)
 			)
 		)
+	)
+
+	(text "POWER BUDGET NOTE (Deferred P1-4):\n- U65 (LMR51420) is rated 2 A total across all 8 +5V_PORT channels (VL_BANK_1 + VL_BANK_2).\n- L5 (FXL0650-6R8-M) is already rated 4 A Irms / 5.8 A Isat; drop-in 3 A upgrade: LMR51430YDDCR (SOT-23-6).\n- JP1-JP4 shunts (TSW-101) are rated 3 A/bank; firmware must cap aggregate bank current <= 3 A (<= 2 A total on +5V_PORT)."
+		(exclude_from_sim no)
+		(at 64.77 383.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15a9a7a8-0347-4792-af02-e79873500780")
 	)
 )
