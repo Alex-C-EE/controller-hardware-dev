@@ -7975,40 +7975,29 @@
 		)
 		(uuid "4bd5af08-d3c7-42f4-bb3d-6e3b5220e1b9")
 	)
-	(text "Lattice TN1204: TCK pull-down"
-		(exclude_from_sim no)
-		(at 96.52 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e70f8cf-728d-4bbd-b867-b8f626b06593")
-	)
-	(label "TCK"
-		(at 101.60 114.30 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "068c49c9-f1c7-409f-b061-0401052ade88")
-	)
 	(wire
 		(pts
-			(xy 101.60 114.30) (xy 101.60 116.84)
+			(xy 83.82 118.11) (xy 96.52 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f324484e-7f4b-413c-8075-f4d663f715b2")
+		(uuid "e5b77575-631b-4e6b-afdb-fcb8f2d7279c")
+	)
+	(wire
+		(pts
+			(xy 96.52 118.11) (xy 96.52 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "719c12cf-322c-4e6f-8107-4126ced308bc")
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 101.60 120.65 0)
+		(at 96.52 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8016,9 +8005,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1483a9fe-045e-401e-87e6-e6a1ccf8e590")
+		(uuid "aadf9bb6-f265-4d55-95ac-65ac8dacd17c")
 		(property "Reference" "R492"
-			(at 104.14 119.38 0)
+			(at 99.06 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8029,7 +8018,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 104.14 121.92 0)
+			(at 99.06 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8040,7 +8029,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8051,7 +8040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8062,7 +8051,7 @@
 			)
 		)
 		(property "Description" "RES 4.7K 1% 0402 MachXO2 JTAG TCK pull-down (TN1204)"
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8073,7 +8062,7 @@
 			)
 		)
 		(property "Part number" "RC0402FR-074K7L"
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8084,7 +8073,7 @@
 			)
 		)
 		(property "LCSC#" "C105871"
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8095,7 +8084,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 101.60 120.65 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8106,10 +8095,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "efe56e24-f284-4e30-8e89-2f5a190f9315")
+			(uuid "04c33de9-63a4-49c3-90c4-661c979992fe")
 		)
 		(pin "2"
-			(uuid "157b12bc-e296-432a-bb6e-dbbe719e47f1")
+			(uuid "f32e46d7-c52c-47af-a7c9-056b89f1f686")
 		)
 		(instances
 			(project "Serial Module"
@@ -8122,7 +8111,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.60 124.46 0)
+		(at 96.52 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8130,9 +8119,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e976f6a8-6e8a-419c-b303-7e22fb9ab9c3")
+		(uuid "c2746420-af4b-4e45-9623-194094c23bca")
 		(property "Reference" "#PWR2520"
-			(at 101.60 130.81 0)
+			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8143,7 +8132,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.60 129.54 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8153,7 +8142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.60 124.46 0)
+			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.60 124.46 0)
+			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8164,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.60 124.46 0)
+			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +8175,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ee0e3aa-1aa2-4579-8727-0dfdf7152eef")
+			(uuid "5c34d9d4-3109-4cd3-af4a-ae99d725340b")
 		)
 		(instances
 			(project "Serial Module"
@@ -8196,5 +8185,16 @@
 				)
 			)
 		)
+	)
+	(text "Lattice TN1204: TCK pull-down"
+		(exclude_from_sim no)
+		(at 93.98 114.30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b40a2ef1-ace3-4678-bce2-1f1b8b5e32ec")
 	)
 )

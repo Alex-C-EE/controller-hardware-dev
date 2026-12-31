@@ -4400,7 +4400,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 134.62 0)
+		(at 265.43 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4411,7 +4411,7 @@
 		(fields_autoplaced yes)
 		(uuid "214bf8c2-19c4-4055-a1a4-c83f7e161017")
 		(property "Reference" "#PWR036"
-			(at 265.43 138.43 0)
+			(at 265.43 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4422,7 +4422,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 265.43 129.54 0)
+			(at 265.43 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4432,7 +4432,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 134.62 0)
+			(at 265.43 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +4443,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 134.62 0)
+			(at 265.43 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4454,7 +4454,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 134.62 0)
+			(at 265.43 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4478,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 107.95 0)
+		(at 265.43 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4489,7 +4489,7 @@
 		(fields_autoplaced yes)
 		(uuid "28785ab6-8b35-467d-ab42-65e578e77977")
 		(property "Reference" "#PWR034"
-			(at 265.43 111.76 0)
+			(at 265.43 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4500,7 +4500,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 265.43 102.87 0)
+			(at 265.43 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4510,7 +4510,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 107.95 0)
+			(at 265.43 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,7 +4521,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 107.95 0)
+			(at 265.43 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4532,7 +4532,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 107.95 0)
+			(at 265.43 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5755,7 +5755,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 27.94 0)
+		(at 265.43 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5766,7 +5766,7 @@
 		(fields_autoplaced yes)
 		(uuid "a61c214b-9f98-48a3-84b3-2b7b09db8668")
 		(property "Reference" "#PWR028"
-			(at 265.43 31.75 0)
+			(at 265.43 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5777,7 +5777,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 265.43 22.86 0)
+			(at 265.43 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5787,7 +5787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 27.94 0)
+			(at 265.43 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5798,7 +5798,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 27.94 0)
+			(at 265.43 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5809,7 +5809,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 27.94 0)
+			(at 265.43 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,7 +6750,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 54.61 0)
+		(at 265.43 50.80 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6761,7 +6761,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc4c32aa-ea74-4774-8f95-961166e1a3f5")
 		(property "Reference" "#PWR030"
-			(at 265.43 58.42 0)
+			(at 265.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6772,7 +6772,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 265.43 49.53 0)
+			(at 265.43 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6782,7 +6782,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 54.61 0)
+			(at 265.43 50.80 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6793,7 +6793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 54.61 0)
+			(at 265.43 50.80 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 54.61 0)
+			(at 265.43 50.80 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6828,7 +6828,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 81.28 0)
+		(at 265.43 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6839,7 +6839,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd7e4f7e-b300-4471-b6c2-2047103bd5df")
 		(property "Reference" "#PWR032"
-			(at 265.43 85.09 0)
+			(at 265.43 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6850,7 +6850,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 265.43 76.2 0)
+			(at 265.43 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6860,7 +6860,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 81.28 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6871,7 +6871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 81.28 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6882,7 +6882,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 81.28 0)
+			(at 265.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,97 +7481,189 @@
 		(at 55.88 82.55)
 		(uuid "84ad7eaf-35a9-43cc-baa9-b3f39904222f")
 	)
-	(text "Local 0.1uF decoupling\n(1x per U2-U6 VCC)"
-		(exclude_from_sim no)
-		(at 191.77 19.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 265.43 27.94) (xy 265.43 24.13)
 		)
-		(uuid "e6e90970-3f11-4222-8350-69e9f3ccd514")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ab904b-5215-48e7-a5fc-e5e402414190")
 	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85b4b4b1-7a0d-4894-9e51-a89c1253ea21")
-		(property "Reference" "#PWR2530"
-			(at 200.66 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	(wire
+		(pts
+			(xy 265.43 26.67) (xy 267.97 26.67)
 		)
-		(property "Value" "+3.3V"
-			(at 200.66 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" ""
-			(at 200.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(uuid "360ea790-422d-4589-8917-437c5205921f")
+	)
+	(wire
+		(pts
+			(xy 275.59 26.67) (xy 276.86 26.67)
 		)
-		(property "Datasheet" ""
-			(at 200.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Description" ""
-			(at 200.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(uuid "4528b6b1-5504-478d-8f4b-8fd4b603b0d7")
+	)
+	(wire
+		(pts
+			(xy 265.43 54.61) (xy 265.43 50.80)
 		)
-		(pin "1"
-			(uuid "67df2292-71a3-4752-af74-ec9f1f2be990")
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2530")
-					(unit 1)
-				)
-			)
+		(uuid "e9c307d4-18ab-4cac-8ecd-06f8baedb347")
+	)
+	(wire
+		(pts
+			(xy 265.43 53.34) (xy 267.97 53.34)
 		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1bef248-5ceb-49ea-aa33-e940df048ff5")
+	)
+	(wire
+		(pts
+			(xy 275.59 53.34) (xy 276.86 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7556327c-2a4c-4da1-996d-c0b7ea29032b")
+	)
+	(wire
+		(pts
+			(xy 265.43 81.28) (xy 265.43 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d76dbd8-f3ac-49f4-b23e-3037caa24678")
+	)
+	(wire
+		(pts
+			(xy 265.43 80.01) (xy 267.97 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84765849-a6de-40e7-b56b-a3da0b939f67")
+	)
+	(wire
+		(pts
+			(xy 275.59 80.01) (xy 276.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48af9528-9602-4876-a598-9870fa8508e6")
+	)
+	(wire
+		(pts
+			(xy 265.43 107.95) (xy 265.43 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1254b62b-9cf9-4b56-a730-4fbe1777ffef")
+	)
+	(wire
+		(pts
+			(xy 265.43 106.68) (xy 267.97 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc3181b1-4806-4db1-9a3b-cc7d0dc59ea5")
+	)
+	(wire
+		(pts
+			(xy 275.59 106.68) (xy 276.86 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cc76c1e-7f85-4532-b254-e0090547c0de")
+	)
+	(wire
+		(pts
+			(xy 265.43 134.62) (xy 265.43 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "987027d8-1c28-46e8-bb05-b3bcc4975f89")
+	)
+	(wire
+		(pts
+			(xy 265.43 133.35) (xy 267.97 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1570067-1a49-4046-8333-3852008fd22c")
+	)
+	(wire
+		(pts
+			(xy 275.59 133.35) (xy 276.86 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0792e479-86da-4917-a86e-3e5b7a73d278")
+	)
+	(junction
+		(at 265.43 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d230420-65f5-4a32-b6bf-3abdfa3dab3d")
+	)
+	(junction
+		(at 265.43 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e591adeb-82ec-40a0-9c07-bcd7b38bf200")
+	)
+	(junction
+		(at 265.43 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7f3c1f7-e463-4851-9a6c-d952dcdead01")
+	)
+	(junction
+		(at 265.43 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8c29e85-dd3d-46fc-af04-61a16fe8fbbc")
+	)
+	(junction
+		(at 265.43 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6822dc15-844a-46b9-a3a4-b449104ea783")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 31.75 0)
+		(at 271.78 26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7579,31 +7671,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c085aa22-34af-46e9-a68a-bf005d411cbe")
+		(uuid "85fa5544-4a78-4df1-8813-3407337a3fa7")
 		(property "Reference" "C189"
-			(at 203.20 30.48 0)
+			(at 271.78 22.10 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" ".1uf"
-			(at 203.20 33.02 0)
+			(at 271.78 23.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7614,7 +7704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7625,7 +7715,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1uF 50V X7R 0402 ESD array decoupling"
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7636,7 +7726,7 @@
 			)
 		)
 		(property "Part number" "CC0402KRX7R9BB104"
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7647,7 +7737,7 @@
 			)
 		)
 		(property "LCSC#" "C131394"
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7658,7 +7748,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 200.66 31.75 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7669,10 +7759,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "96c7f081-9df6-433b-ac45-2385aaf2b290")
+			(uuid "d841fb93-a2b9-4b4e-b329-a6bf4353a691")
 		)
 		(pin "2"
-			(uuid "4f8a602d-3d71-457b-aca4-9feec9681a61")
+			(uuid "0a6d7776-76b4-4df7-a18a-656a86d63230")
 		)
 		(instances
 			(project "Serial Module"
@@ -7685,7 +7775,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 35.56 0)
+		(at 276.86 26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7693,9 +7783,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "84fc6a14-a8f4-4ce3-93f8-505a5ff7bb2a")
-		(property "Reference" "#PWR2531"
-			(at 200.66 41.91 0)
+		(uuid "e7da9a8e-bb9c-417f-9f99-9ad3b48345d5")
+		(property "Reference" "#PWR2530"
+			(at 276.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7706,7 +7796,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 40.64 0)
+			(at 281.94 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7716,7 +7806,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 35.56 0)
+			(at 276.86 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7727,7 +7817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 35.56 0)
+			(at 276.86 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7738,7 +7828,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 35.56 0)
+			(at 276.86 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7749,89 +7839,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "17f43420-5eb4-4944-997d-50a5a9acaf9f")
+			(uuid "8a6cf6af-1327-4549-b064-d67e5390b4f8")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2531")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f526dc10-01e4-42b8-b565-e8485aa4f2de")
-		(property "Reference" "#PWR2532"
-			(at 200.66 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 200.66 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecd75024-0ec2-412a-a1da-fe750c26ac22")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2532")
+					(reference "#PWR2530")
 					(unit 1)
 				)
 			)
@@ -7839,7 +7852,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 58.42 0)
+		(at 271.78 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7847,31 +7860,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0e467239-1544-44a3-8df8-70c792d6b3b1")
+		(uuid "9ac598eb-d97c-450f-a6b9-02b6b22a161c")
 		(property "Reference" "C190"
-			(at 203.20 57.15 0)
+			(at 271.78 48.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" ".1uf"
-			(at 203.20 59.69 0)
+			(at 271.78 50.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,7 +7893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7893,7 +7904,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1uF 50V X7R 0402 ESD array decoupling"
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7904,7 +7915,7 @@
 			)
 		)
 		(property "Part number" "CC0402KRX7R9BB104"
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7915,7 +7926,7 @@
 			)
 		)
 		(property "LCSC#" "C131394"
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7926,7 +7937,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 200.66 58.42 0)
+			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7937,10 +7948,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "83979fa9-3c3e-413a-815b-5884fb2bd2ef")
+			(uuid "7fee30f6-5cad-4f8c-ae43-0e5d1c2c695b")
 		)
 		(pin "2"
-			(uuid "62d42a8f-0c5d-4cfe-9e77-8b00f3586905")
+			(uuid "79ac279b-4cf8-4186-884c-51c343a2d2dd")
 		)
 		(instances
 			(project "Serial Module"
@@ -7953,7 +7964,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 62.23 0)
+		(at 276.86 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7961,9 +7972,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "99cee44d-1b3a-4cd6-8661-49ec02e35250")
-		(property "Reference" "#PWR2533"
-			(at 200.66 68.58 0)
+		(uuid "8b70a048-ccde-4313-8eb0-ef1d26910e09")
+		(property "Reference" "#PWR2531"
+			(at 276.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7974,7 +7985,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 67.31 0)
+			(at 281.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7984,7 +7995,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 62.23 0)
+			(at 276.86 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7995,7 +8006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 62.23 0)
+			(at 276.86 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8006,7 +8017,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 62.23 0)
+			(at 276.86 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8017,89 +8028,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f53a9e4-b97c-4728-9341-63a4ea261551")
+			(uuid "774a12ce-9a28-4fe9-a1f3-7bf6fb8bf178")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2533")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0214a094-1017-4d15-a8aa-3935ffbc5d8d")
-		(property "Reference" "#PWR2534"
-			(at 200.66 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 200.66 76.20 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f54b4766-1dd6-41ba-9c58-d524d947a248")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2534")
+					(reference "#PWR2531")
 					(unit 1)
 				)
 			)
@@ -8107,7 +8041,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 85.09 0)
+		(at 271.78 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8115,31 +8049,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8693cd9e-c22b-4b99-ade6-070cc4b17fbd")
+		(uuid "d3b4533c-2feb-438f-8f8e-7254ec4df6c4")
 		(property "Reference" "C191"
-			(at 203.20 83.82 0)
+			(at 271.78 75.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" ".1uf"
-			(at 203.20 86.36 0)
+			(at 271.78 77.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +8082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +8093,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1uF 50V X7R 0402 ESD array decoupling"
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8172,7 +8104,7 @@
 			)
 		)
 		(property "Part number" "CC0402KRX7R9BB104"
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,7 +8115,7 @@
 			)
 		)
 		(property "LCSC#" "C131394"
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8194,7 +8126,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 200.66 85.09 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8205,10 +8137,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f71b4191-7ca4-414f-b487-a752bb4ed8e5")
+			(uuid "d3cd6b1b-6db3-4b71-a5eb-4480593fcf23")
 		)
 		(pin "2"
-			(uuid "fbcf746b-9f95-44d4-b01f-c65c3051d31a")
+			(uuid "6d98d68f-a309-44a3-a3a7-20ba6eb81162")
 		)
 		(instances
 			(project "Serial Module"
@@ -8221,7 +8153,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 88.90 0)
+		(at 276.86 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8229,9 +8161,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9b60ea29-d96f-4375-8d2d-345cf801cc7f")
-		(property "Reference" "#PWR2535"
-			(at 200.66 95.25 0)
+		(uuid "8dbe0c1f-a9e9-41ac-ac45-4e785684c7fe")
+		(property "Reference" "#PWR2532"
+			(at 276.86 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8242,7 +8174,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 93.98 0)
+			(at 281.94 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8252,7 +8184,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 88.90 0)
+			(at 276.86 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8263,7 +8195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 88.90 0)
+			(at 276.86 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8274,7 +8206,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 88.90 0)
+			(at 276.86 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,89 +8217,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ab68e32-56a4-40bc-a22b-f7101117aac9")
+			(uuid "cc7b3de0-6322-4bbd-b1ea-a1ec93beb612")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2535")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "432419ae-7228-4560-bca1-bd01d1dc9750")
-		(property "Reference" "#PWR2536"
-			(at 200.66 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 200.66 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40c9a993-7575-4e39-915b-ab90497a28ae")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2536")
+					(reference "#PWR2532")
 					(unit 1)
 				)
 			)
@@ -8375,7 +8230,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 111.76 0)
+		(at 271.78 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8383,31 +8238,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "abb4efc6-67b4-4e9a-99b3-ef7fef9400a0")
+		(uuid "cf1abd24-2ab0-47ed-8e66-c843800c44ee")
 		(property "Reference" "C192"
-			(at 203.20 110.49 0)
+			(at 271.78 102.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" ".1uf"
-			(at 203.20 113.03 0)
+			(at 271.78 103.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8418,7 +8271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8429,7 +8282,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1uF 50V X7R 0402 ESD array decoupling"
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8440,7 +8293,7 @@
 			)
 		)
 		(property "Part number" "CC0402KRX7R9BB104"
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8451,7 +8304,7 @@
 			)
 		)
 		(property "LCSC#" "C131394"
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8315,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 200.66 111.76 0)
+			(at 271.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8473,10 +8326,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "13b607c0-5e12-46dc-8fca-f88ab36d8038")
+			(uuid "d341e21d-43ea-4ad9-bb7f-5287212df75b")
 		)
 		(pin "2"
-			(uuid "b9d52112-db7a-4d43-865c-37da65ce283c")
+			(uuid "83cf2ce0-c3c5-46f4-a010-b834bc685ca7")
 		)
 		(instances
 			(project "Serial Module"
@@ -8489,7 +8342,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 115.57 0)
+		(at 276.86 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8497,9 +8350,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5f72e33e-74df-44ed-9d84-8a2d093e4e39")
-		(property "Reference" "#PWR2537"
-			(at 200.66 121.92 0)
+		(uuid "d5bd0298-77c5-4733-9c8e-4d0cb62beb10")
+		(property "Reference" "#PWR2533"
+			(at 276.86 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8510,7 +8363,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 120.65 0)
+			(at 281.94 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8520,7 +8373,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 115.57 0)
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8531,7 +8384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 115.57 0)
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8542,7 +8395,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 115.57 0)
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8553,89 +8406,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "abc007a0-578a-47af-9053-e21c7c2c1905")
+			(uuid "64f81cb3-ee3c-41da-a3fb-85b71d823316")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2537")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2305bf5d-8bbe-4394-a59f-9827402f6717")
-		(property "Reference" "#PWR2538"
-			(at 200.66 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 200.66 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40b20d0a-4567-4123-bb07-fa7d481bc6f4")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2538")
+					(reference "#PWR2533")
 					(unit 1)
 				)
 			)
@@ -8643,7 +8419,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 138.43 0)
+		(at 271.78 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8651,31 +8427,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "65cd157e-6ecb-43a8-98b0-833e61334893")
+		(uuid "691f1d7f-4dbf-42b1-a75e-63ef05b2cecc")
 		(property "Reference" "C193"
-			(at 203.20 137.16 0)
+			(at 271.78 128.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" ".1uf"
-			(at 203.20 139.70 0)
+			(at 271.78 130.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8686,7 +8460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8697,7 +8471,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1uF 50V X7R 0402 ESD array decoupling"
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,7 +8482,7 @@
 			)
 		)
 		(property "Part number" "CC0402KRX7R9BB104"
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +8493,7 @@
 			)
 		)
 		(property "LCSC#" "C131394"
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8730,7 +8504,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 200.66 138.43 0)
+			(at 271.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8741,10 +8515,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4146af36-3ae9-4eba-88ea-dd724e02b9d7")
+			(uuid "acee68a9-f9be-48db-af10-5d929c503e61")
 		)
 		(pin "2"
-			(uuid "aa15ca50-7d2c-4f29-8708-53a5669c8509")
+			(uuid "c4f78194-a365-4fe2-9ec0-5dfa2f64a325")
 		)
 		(instances
 			(project "Serial Module"
@@ -8757,7 +8531,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 142.24 0)
+		(at 276.86 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8765,9 +8539,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "578b2d8c-dd3b-4fd0-a2f5-dc65ae720169")
-		(property "Reference" "#PWR2539"
-			(at 200.66 148.59 0)
+		(uuid "d14cd22c-382f-49e4-979a-63ecffefa8b3")
+		(property "Reference" "#PWR2534"
+			(at 276.86 139.70 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8778,7 +8552,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 147.32 0)
+			(at 281.94 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8788,7 +8562,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 142.24 0)
+			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8799,7 +8573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 142.24 0)
+			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8810,7 +8584,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 142.24 0)
+			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8821,12 +8595,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb5e4f6f-05d3-4e6c-90fa-120e7658e048")
+			(uuid "8f532760-9e49-4d62-b090-f896f1133f30")
 		)
 		(instances
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/e9bc8300-841d-4524-a11f-2bfba2a15d2a"
-					(reference "#PWR2539")
+					(reference "#PWR2534")
 					(unit 1)
 				)
 			)

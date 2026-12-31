@@ -35294,7 +35294,7 @@
 	)
 	(hierarchical_label "PORT_4+"
 		(shape output)
-		(at 600.71 102.87 0)
+		(at 637.54 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35325,7 +35325,7 @@
 	)
 	(hierarchical_label "PORT_1+"
 		(shape output)
-		(at 600.71 110.49 0)
+		(at 637.54 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35356,7 +35356,7 @@
 	)
 	(hierarchical_label "PORT_2+"
 		(shape output)
-		(at 600.71 118.11 0)
+		(at 637.54 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35387,7 +35387,7 @@
 	)
 	(hierarchical_label "PORT_3+"
 		(shape output)
-		(at 600.71 125.73 0)
+		(at 637.54 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35418,7 +35418,7 @@
 	)
 	(hierarchical_label "PORT_8+"
 		(shape output)
-		(at 600.71 227.33 0)
+		(at 637.54 227.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35449,7 +35449,7 @@
 	)
 	(hierarchical_label "PORT_7+"
 		(shape output)
-		(at 600.71 234.95 0)
+		(at 637.54 234.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35480,7 +35480,7 @@
 	)
 	(hierarchical_label "PORT_6+"
 		(shape output)
-		(at 600.71 242.57 0)
+		(at 637.54 242.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35511,7 +35511,7 @@
 	)
 	(hierarchical_label "PORT_5+"
 		(shape output)
-		(at 600.71 250.19 0)
+		(at 637.54 250.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36066,1785 +36066,6 @@
 			)
 		)
 	)
-	(text "RJ45 Port Power TVS Protection (26V Unidirectional, place near J3 RJ45 power pins)"
-		(exclude_from_sim no)
-		(at 368.30 330.20 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "d9076f7a-4f2b-4565-a1f7-52e051af48ed")
-	)
-	(label "PORT_1+"
-		(at 375.92 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ee12e076-e245-4fd0-b894-92617534ed69")
-	)
-	(wire
-		(pts
-			(xy 375.92 342.90) (xy 375.92 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb3ed427-768e-44cd-aa34-2a64df38f949")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 375.92 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e55a289d-adee-495c-af63-1c850ec0c6f8")
-		(property "Reference" "D93"
-			(at 378.46 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 378.46 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 375.92 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27fdcfc8-89c1-4ec2-afb6-85a2075b7a03")
-		)
-		(pin "2"
-			(uuid "91155dda-73a9-41d6-ac20-cf910705652e")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D93")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 375.92 356.87) (xy 375.92 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ed0ac4d-2c3b-4403-8f4b-5d322c87bd17")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 375.92 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "965df3bc-6726-4c2f-9352-6ee4e4d09a4d")
-		(property "Reference" "#PWR2500"
-			(at 375.92 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 375.92 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 375.92 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 375.92 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 375.92 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ea2103a-c6ca-4c11-bf3d-9c369a6eabe1")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2500")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_2+"
-		(at 403.86 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1480e5cf-c9fc-4254-bff9-f3aadf02ca84")
-	)
-	(wire
-		(pts
-			(xy 403.86 342.90) (xy 403.86 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08020f1b-d950-41a9-9e42-db97693741df")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 403.86 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "22e7b86f-8339-4a30-b71f-88b1c8a9fc3b")
-		(property "Reference" "D94"
-			(at 406.40 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 406.40 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 403.86 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a436d7a9-1ee1-44f5-b17f-020e09e48998")
-		)
-		(pin "2"
-			(uuid "b1d3597f-e292-4604-8daa-71f506de0f67")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D94")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 403.86 356.87) (xy 403.86 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "478207d8-0fd7-48fc-ba42-0b43f3d24be5")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 403.86 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f06fae21-90a7-490b-8f78-c847809b4456")
-		(property "Reference" "#PWR2501"
-			(at 403.86 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 403.86 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 403.86 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 403.86 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 403.86 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80c1b173-1a47-4572-baa4-f9787545a0dc")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_3+"
-		(at 431.80 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2d185006-31f7-4d0b-8151-23b8d6e8a2da")
-	)
-	(wire
-		(pts
-			(xy 431.80 342.90) (xy 431.80 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b68f6776-c7b7-4b46-ae4a-7fa8afaae3d6")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 431.80 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec31852c-5752-4206-bc64-2f9dae8b78d5")
-		(property "Reference" "D95"
-			(at 434.34 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 434.34 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 431.80 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e99fbd73-7e42-404e-8d0e-334a2ea49c8f")
-		)
-		(pin "2"
-			(uuid "a16b0710-2aab-4e5a-836c-515538a1624a")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D95")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 431.80 356.87) (xy 431.80 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9918764c-2620-40c8-a36b-c985ab3b53bc")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 431.80 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b9a0985-5157-458e-86bc-5b31b06e10e9")
-		(property "Reference" "#PWR2502"
-			(at 431.80 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 431.80 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 431.80 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 431.80 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 431.80 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e468952-2552-45c4-9c0e-0582d18b341a")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2502")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_4+"
-		(at 459.74 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f3639940-7222-4f57-b7ff-52f2974dd988")
-	)
-	(wire
-		(pts
-			(xy 459.74 342.90) (xy 459.74 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84fa8a46-d30f-49c1-bfce-2a0e324612ee")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 459.74 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a56b9d32-e6d3-48ed-a18a-7fbb0e95b8b6")
-		(property "Reference" "D96"
-			(at 462.28 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 462.28 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 459.74 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc71de35-12ab-4cea-8835-30e2e8f20ad5")
-		)
-		(pin "2"
-			(uuid "480b4829-f45b-46ea-82a7-d0bd102a8037")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D96")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 459.74 356.87) (xy 459.74 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13d0ade9-b0c4-4ffe-9ba0-b93459be4d1b")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 459.74 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73712b72-468a-4d05-bd2d-919ad9a3c6e2")
-		(property "Reference" "#PWR2503"
-			(at 459.74 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 459.74 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 459.74 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 459.74 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 459.74 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "191dc8c5-237e-4f3f-89d6-177ca25be11e")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2503")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_5+"
-		(at 487.68 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e735d2b2-e778-4c06-bb41-98d2bc98f237")
-	)
-	(wire
-		(pts
-			(xy 487.68 342.90) (xy 487.68 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "265ecfa2-716f-4c06-806f-914be78f8416")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 487.68 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b9226bb-a4f9-4123-84d1-62c37c43cfff")
-		(property "Reference" "D97"
-			(at 490.22 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 490.22 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 487.68 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2f11506-5a73-4629-a006-4aa0ffefcdc8")
-		)
-		(pin "2"
-			(uuid "b0be260e-a681-40f7-abe4-551454480276")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 487.68 356.87) (xy 487.68 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03e53326-e637-412a-a6a3-ad6df4efcb44")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 487.68 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a90f52a2-db43-4f98-84ac-478ddf31de74")
-		(property "Reference" "#PWR2504"
-			(at 487.68 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 487.68 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 487.68 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 487.68 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 487.68 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "86e7a1b8-a14e-4760-8814-e12525a172c3")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2504")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_6+"
-		(at 515.62 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "af22b2ad-7c28-46e9-b03f-b9e0b4951957")
-	)
-	(wire
-		(pts
-			(xy 515.62 342.90) (xy 515.62 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a810961f-d7f2-4470-a0a0-17dcebdf849d")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 515.62 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4405f528-77ac-4cb7-8798-aa345f2f7fd0")
-		(property "Reference" "D98"
-			(at 518.16 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 518.16 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 515.62 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f7ae745-6498-44ca-afb3-cc035748b689")
-		)
-		(pin "2"
-			(uuid "95d7082d-6cca-40a1-8d3f-d9645e76efca")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D98")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 515.62 356.87) (xy 515.62 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "032371e7-8b6a-43df-9009-61042c268105")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 515.62 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa2810c8-aa08-47f2-bdd0-6f7aa59ee643")
-		(property "Reference" "#PWR2505"
-			(at 515.62 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 515.62 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 515.62 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 515.62 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 515.62 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45226923-96ad-40fd-80f3-96898dda7cf3")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2505")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_7+"
-		(at 543.56 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4cd02e6d-bcb1-490a-8cd9-0a9726c33a27")
-	)
-	(wire
-		(pts
-			(xy 543.56 342.90) (xy 543.56 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c489c4f-2efc-43b9-a681-8d6692542d86")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 543.56 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "025ce44b-fc34-42f8-9455-cfb1c4948342")
-		(property "Reference" "D99"
-			(at 546.10 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 546.10 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 543.56 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7351d2f8-e8a4-4486-838f-ecc3595c80e3")
-		)
-		(pin "2"
-			(uuid "decd4d13-845f-41dc-95f6-f32865261a1b")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 543.56 356.87) (xy 543.56 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a1211ba-e780-408b-a898-edb7e25b2e21")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 543.56 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "be4ae7a8-71bb-4e96-bf06-5a6b71fc2931")
-		(property "Reference" "#PWR2506"
-			(at 543.56 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 543.56 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 543.56 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 543.56 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 543.56 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36bc8965-65f2-4522-a9a1-09f22c57ae03")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2506")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "PORT_8+"
-		(at 571.50 342.90 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0867f252-9f1c-41f5-880a-42712a9f30b6")
-	)
-	(wire
-		(pts
-			(xy 571.50 342.90) (xy 571.50 349.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9dc82d7-8379-4240-9026-d5bcc5e6e8b8")
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
-		(at 571.50 353.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80ab21d8-69d0-4400-bb5f-9814e057841f")
-		(property "Reference" "D100"
-			(at 574.04 351.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ26A"
-			(at 574.04 354.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part number" "SMAJ26A-TR"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C132945"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 571.50 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acfbed4b-f761-4bfb-98b0-d9585405b81a")
-		)
-		(pin "2"
-			(uuid "bf244a36-900c-48a5-a47a-01950f1bc64d")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "D100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 571.50 356.87) (xy 571.50 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bf917d6-56b7-47a5-a413-735a9297c0ca")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 571.50 359.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6dcf1afe-d2ca-4778-8469-089fbcf391c1")
-		(property "Reference" "#PWR2507"
-			(at 571.50 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 571.50 364.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 571.50 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 571.50 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 571.50 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ce7fcbc3-cef9-456a-aa6b-059a90287583")
-		)
-		(instances
-			(project "Serial Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
-					(reference "#PWR2507")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(text "POWER BUDGET NOTE (Deferred P1-4):\n- U65 (LMR51420) is rated 2 A total across all 8 +5V_PORT channels (VL_BANK_1 + VL_BANK_2).\n- L5 (FXL0650-6R8-M) is already rated 4 A Irms / 5.8 A Isat; drop-in 3 A upgrade: LMR51430YDDCR (SOT-23-6).\n- JP1-JP4 shunts (TSW-101) are rated 3 A/bank; firmware must cap aggregate bank current <= 3 A (<= 2 A total on +5V_PORT)."
 		(exclude_from_sim no)
 		(at 64.77 383.54 0)
@@ -37866,5 +36087,1426 @@
 			(justify left bottom)
 		)
 		(uuid "91eaed2c-d3df-4c14-8acf-6e816b59f2dc")
+	)
+	(wire
+		(pts
+			(xy 600.71 102.87) (xy 637.54 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d73878d-f6cf-4090-89f4-e02c1b14854f")
+	)
+	(wire
+		(pts
+			(xy 595.63 102.87) (xy 595.63 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab32dc2-907e-44dd-b720-086a8145e5c4")
+	)
+	(wire
+		(pts
+			(xy 595.63 144.78) (xy 595.63 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "888b22bb-3ab6-480a-a62f-fd907992547b")
+	)
+	(wire
+		(pts
+			(xy 600.71 110.49) (xy 637.54 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cc8dd4a-7964-42c2-84a8-cc4351ec295b")
+	)
+	(wire
+		(pts
+			(xy 608.33 110.49) (xy 608.33 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98629d61-abd5-4711-9e70-3932752f71a5")
+	)
+	(wire
+		(pts
+			(xy 608.33 144.78) (xy 608.33 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0071b08d-f691-4ff9-a373-848295e4e0d2")
+	)
+	(wire
+		(pts
+			(xy 600.71 118.11) (xy 637.54 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30533afc-9971-4a33-895d-6d92b3511907")
+	)
+	(wire
+		(pts
+			(xy 621.03 118.11) (xy 621.03 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d8dfba0-5a16-4056-adc1-81afada43342")
+	)
+	(wire
+		(pts
+			(xy 621.03 144.78) (xy 621.03 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2adc1dc1-cf1e-4d23-a16d-5f4c6f024740")
+	)
+	(wire
+		(pts
+			(xy 600.71 125.73) (xy 637.54 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b66dce8b-16f7-47db-b8aa-78660c9025ef")
+	)
+	(wire
+		(pts
+			(xy 633.73 125.73) (xy 633.73 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26613633-d967-4594-8b78-bc474c7fe1a5")
+	)
+	(wire
+		(pts
+			(xy 633.73 144.78) (xy 633.73 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91a09ff2-14e2-4e47-bbff-b1e4fc0fe2e0")
+	)
+	(wire
+		(pts
+			(xy 600.71 227.33) (xy 637.54 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a442a59f-786a-429a-a694-321a746f34c1")
+	)
+	(wire
+		(pts
+			(xy 595.63 227.33) (xy 595.63 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0fe9d1-dd22-4eab-a015-ad7a560c01fe")
+	)
+	(wire
+		(pts
+			(xy 595.63 269.24) (xy 595.63 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "954dd493-cdf5-421d-b767-7d2bc4907198")
+	)
+	(wire
+		(pts
+			(xy 600.71 234.95) (xy 637.54 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d72eefe1-f794-45a5-a27b-bd40936dde34")
+	)
+	(wire
+		(pts
+			(xy 608.33 234.95) (xy 608.33 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb32f860-0220-4a48-82ea-5c83ac3768ec")
+	)
+	(wire
+		(pts
+			(xy 608.33 269.24) (xy 608.33 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6beb9a-c8ed-4ab7-9796-92d6958d76b6")
+	)
+	(wire
+		(pts
+			(xy 600.71 242.57) (xy 637.54 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e58dfbdb-467e-4388-8836-fcdc045616fe")
+	)
+	(wire
+		(pts
+			(xy 621.03 242.57) (xy 621.03 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9be544c2-607c-4545-8de8-d12b848a788e")
+	)
+	(wire
+		(pts
+			(xy 621.03 269.24) (xy 621.03 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "014fe0e6-278f-4320-9254-df6e05a0e477")
+	)
+	(wire
+		(pts
+			(xy 600.71 250.19) (xy 637.54 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b95630-8637-4552-b916-b93d227c3479")
+	)
+	(wire
+		(pts
+			(xy 633.73 250.19) (xy 633.73 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30488baf-9829-4c9c-bc02-0c46e191e900")
+	)
+	(wire
+		(pts
+			(xy 633.73 269.24) (xy 633.73 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "714b6b81-9785-4268-b6fe-9188bb77b335")
+	)
+	(wire
+		(pts
+			(xy 595.63 148.59) (xy 633.73 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9847f308-9d67-4d5d-a520-0705aaa5e318")
+	)
+	(wire
+		(pts
+			(xy 595.63 273.05) (xy 633.73 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3ed31d9-3d53-4ba7-a0f9-4f553aa51a79")
+	)
+	(junction
+		(at 595.63 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56060668-1f1e-4d94-98ac-c0760507b25a")
+	)
+	(junction
+		(at 595.63 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "123e6263-8cae-4f50-9e58-bc3e930c9818")
+	)
+	(junction
+		(at 608.33 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f60cb4b5-2566-41e8-bcc7-53b06d59b0f8")
+	)
+	(junction
+		(at 608.33 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf981bd1-4be6-4335-a854-5158d8718cb2")
+	)
+	(junction
+		(at 608.33 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16fe4185-31db-4edf-aa54-8ed57e98942a")
+	)
+	(junction
+		(at 608.33 273.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60d28dad-47e1-4746-ac19-7eb8416bac1f")
+	)
+	(junction
+		(at 614.68 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "258131e1-920c-484d-a418-c9288f138f50")
+	)
+	(junction
+		(at 614.68 273.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eaa14d94-2e1d-497b-97fc-2bc9062421ec")
+	)
+	(junction
+		(at 621.03 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6eaf196f-85dd-4eeb-8c55-7739cc2ca9b6")
+	)
+	(junction
+		(at 621.03 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3281bd99-67cf-4099-b1aa-3a19da08b4e5")
+	)
+	(junction
+		(at 621.03 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5922310-25c1-41fc-9691-3d00209de8a8")
+	)
+	(junction
+		(at 621.03 273.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d7567d5-4687-4be1-9b66-f2ea445ddd9f")
+	)
+	(junction
+		(at 633.73 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72f26d56-38e7-4ca0-9a02-46bbaa997204")
+	)
+	(junction
+		(at 633.73 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "863c15ab-ceae-4206-b744-59450037bfe8")
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 595.63 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4775e1a-c51e-4c6a-b490-3109f02036cb")
+		(property "Reference" "D96"
+			(at 598.17 139.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 598.17 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 595.63 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38e928d5-4a67-4e22-9f30-0e338f0abe1a")
+		)
+		(pin "2"
+			(uuid "68e7e04d-24a5-49eb-9818-044eb92c42cc")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 608.33 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c30e7d90-1e64-4f0d-afd2-509e32c7eb31")
+		(property "Reference" "D93"
+			(at 610.87 139.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 610.87 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 608.33 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b707f78-0e61-43be-8901-589c770bc9a4")
+		)
+		(pin "2"
+			(uuid "954b5326-50fd-4bae-948f-574fb03fa11d")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 621.03 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31b1b08-7eaa-4ea1-8b93-d2d71b6c094a")
+		(property "Reference" "D94"
+			(at 623.57 139.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 623.57 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 621.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72fdfa45-b8f0-4240-a34d-918867815213")
+		)
+		(pin "2"
+			(uuid "dd7b2ccd-405d-479f-b2d5-6dbee22b704e")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 633.73 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcc5aa26-2945-4567-b8c5-f06bccc8083d")
+		(property "Reference" "D95"
+			(at 636.27 139.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 636.27 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 633.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7b75267-af5b-4fe4-8fb4-ec0bd6621401")
+		)
+		(pin "2"
+			(uuid "feac1472-9c56-422d-b82e-8293014894a9")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 595.63 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "37f6cde3-4510-4784-83a1-cc435dca0aea")
+		(property "Reference" "D100"
+			(at 598.17 264.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 598.17 266.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 595.63 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "021b3cee-a095-4051-bd7c-4552db8fa34c")
+		)
+		(pin "2"
+			(uuid "eaa83c4f-6185-4a4f-90c6-e1f7f5086121")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 608.33 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77e7185a-d7d5-49ad-8e3a-67262e8945f7")
+		(property "Reference" "D99"
+			(at 610.87 264.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 610.87 266.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 608.33 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6caad271-c69d-46b0-b9cc-cf2024a598ff")
+		)
+		(pin "2"
+			(uuid "39d6be8d-6635-482d-83eb-f9ef68925bcf")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 621.03 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7468eb18-f46a-46c5-b5cb-c90ee109daa1")
+		(property "Reference" "D98"
+			(at 623.57 264.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 623.57 266.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 621.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60216cba-b266-4065-8e4f-10bbac5bd4fd")
+		)
+		(pin "2"
+			(uuid "4dcb7526-42cd-4330-bff7-2daf72761aa6")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D98")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ26A")
+		(at 633.73 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "377a28b7-4ebb-44e3-98a1-3f6ffee2aed1")
+		(property "Reference" "D97"
+			(at 636.27 264.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ26A"
+			(at 636.27 266.70 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj.pdf"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode 26V 400W Unidirectional SMA (DO-214AC)"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ26A-TR"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C132945"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 633.73 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "536a5714-38c5-4874-a922-f35ed4c935d9")
+		)
+		(pin "2"
+			(uuid "40f4db43-174e-4b62-af19-b3b8ecd9fec0")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "D97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 614.68 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4547cf58-527b-4812-9eac-3a2bece642cf")
+		(property "Reference" "#PWR2500"
+			(at 614.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 614.68 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 614.68 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 614.68 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 614.68 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8934fdff-c894-4ce4-be64-bcd1fe7ba875")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "#PWR2500")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 614.68 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96b8b3a3-f1ac-4b99-8565-d4d3b77ca23f")
+		(property "Reference" "#PWR2501"
+			(at 614.68 279.40 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 614.68 278.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 614.68 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 614.68 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 614.68 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a6a9058-7405-43d2-8695-6a364175007e")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/18a2df33-799a-4730-923c-d956630ad4c9/eec1a144-ca2d-4a7e-8b02-f5293523ad21"
+					(reference "#PWR2501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "D93-D100: Place near J3 RJ45 power pins"
+		(exclude_from_sim no)
+		(at 593.09 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f54c362-2fb9-4cd3-b000-2e41b851f86f")
 	)
 )
