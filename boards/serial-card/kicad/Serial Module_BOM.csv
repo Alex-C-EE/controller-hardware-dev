@@ -11,7 +11,7 @@
 "D1","22-23C","footprints:22-23C_EVE","Everlight","22-23C/R6GHBHW-C01/2C","C181865","1",""
 "D3,D4,D28-D35,D50-D55","LBAT54SLT1G","Package_TO_SOT_SMD:SOT-23","LRC","LBAT54SLT1G","C12765","16",""
 "D6,D7,D36-D49","SM712_SOT23","Package_TO_SOT_SMD:SOT-23","MDD(Microdiode Semiconductor)","SM712","C502564","16",""
-"D8-D27","SS34","Diode_SMD:D_SMA","MDD","SS34","C8678","20",""
+"D8-D27","D_Schottky","Diode_SMD:D_SOD-123F","GOODWORK","K24","C908664","20",""
 "D56-D60","TVS2700","Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm","TI","TVS2700DRVR","C523797","5",""
 "D61-D76","BAT54SDW","Package_TO_SOT_SMD:SOT-363_SC-70-6","Diodes Incorporated","BAT54SDW-7-F","C134413","16",""
 "D93-D100","SMAJ26A","Diode_SMD:D_SMA","STMicroelectronics","SMAJ26A-TR","C132945","8",""

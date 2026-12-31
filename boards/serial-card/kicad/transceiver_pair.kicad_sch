@@ -12523,7 +12523,7 @@
 		(color 0 0 0 0)
 		(uuid "c8b56727-ae48-4984-91a8-1ff47c62bb73")
 	)
-	(text "HV-Safe Pair-Level RS-485 Biasing (Option 1: -7V..+12V Off-State Isolation)"
+	(text "HV-Safe Pair-Level RS-485 Biasing (-7V..+12V Off-State Isolation)"
 		(exclude_from_sim no)
 		(at 25.40 20.32 0)
 		(effects
